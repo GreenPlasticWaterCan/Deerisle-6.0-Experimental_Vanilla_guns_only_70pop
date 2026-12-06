@@ -345,28 +345,12 @@
 		<damage min="0.0" max="0.35" />
 	</type>
 	<type name="Bear_Beige">
-		<cargo chance="0.00">
-			<item name="Paper" chance="0.50" />
-			<item name="Rag" chance="0.50" />
-		</cargo>
 	</type>
 	<type name="Bear_Dark">
-		<cargo chance="0.00">
-			<item name="Paper" chance="0.50" />
-			<item name="Rag" chance="0.50" />
-		</cargo>
 	</type>
 	<type name="Bear_Pink">
-		<cargo chance="0.00">
-			<item name="Paper" chance="0.50" />
-			<item name="Rag" chance="0.50" />
-		</cargo>
 	</type>
 	<type name="Bear_White">
-		<cargo chance="0.00">
-			<item name="Paper" chance="0.50" />
-			<item name="Rag" chance="0.50" />
-		</cargo>
 	</type>
 	<type name="ShortJeans_Black">
 		<cargo preset="foodVillage" />
@@ -1147,9 +1131,6 @@
 			<item name="MedicalScrubsHat_Green" chance="1.0" />
 		</attachments>
 		<cargo preset="foodArmy" />
-		<cargo chance="1.0">
-			<item name="PunchedCard" chance="0.4" />
-		</cargo>
 	</type>
 	<type name="ZmbM_usSoldier_Heavy_Woodland">
 		<cargo preset="foodArmy" />		
@@ -2563,7 +2544,7 @@
 			<item name="HuntingOptic" chance="1.00" />
 		</attachments>
 		<attachments chance="0.50">
-			<item name="Mag_CZ550_10rnd" chance="1.00" />
+			<item name="Mag_CZ550_10Rnd" chance="1.00" />
 		</attachments>
 	</type>
 	<type name="PP19">
@@ -2679,15 +2660,6 @@
 			<item name="Mag_PM73_15Rnd" chance="0.50" />
 		</attachments>
 	</type>
-	<type name="Scout">
-		<attachments chance="1.00">
-			<item name="M68Optic" chance="0.30" />
-			<item name="ACOGOptic" chance="1.00" />
-		</attachments>
-		<attachments chance="0.10">
-			<item name="Mag_Scout_5Rnd" chance="1.00" />
-		</attachments>
-	</type>
 	<type name="Trumpet">
 		<attachments chance="0.25">
 			<item name="HuntingOptic" chance="1.00" />
@@ -2705,22 +2677,6 @@
 		</attachments>
 		<attachments chance="0.10">
 			<item name="FNP45_MRDSOptic" chance="1.00" />
-		</attachments>
-	</type>
-	<type name="LongHorn">
-		<attachments chance="0.20">
-			<item name="Crossbow_RedpointOptic" chance="1.00" />
-		</attachments>
-		<attachments chance="1.00">
-			<item name="PistolOptic" chance="1.00" />
-		</attachments>
-	</type>
-	<type name="P1">
-		<attachments chance="0.10">
-			<item name="PistolSuppressor" chance="1.00" />
-		</attachments>
-		<attachments chance="0.10">
-			<item name="Mag_P1_8Rnd" chance="1.00" />
 		</attachments>
 	</type>
 	<type name="Red9">
@@ -3034,9 +2990,6 @@
 		<attachments chance="1.00">
 			<item name="CarBattery" chance="0.50" />
 		</attachments>
-		<cargo chance="0.10">
-			<item name="JerryCan" chance="1.0" />
-		</cargo>
 	</type>
 	<type name="OffroadHatchback_Blue">
 		<attachments chance="1.00">
@@ -3511,7 +3464,7 @@
 			<item name="HeadlightH7" chance="0.40" />
 		</attachments>
 		<attachments chance="1.00">
-			<item name="sedan_02_Door_1_1_Red" chance="0.30" />
+			<item name="Sedan_02_Door_1_1_Red" chance="0.30" />
 		</attachments>
 		<attachments chance="1.00">
 			<item name="Sedan_02_Door_1_2_Red" chance="0.30" />
@@ -3561,7 +3514,7 @@
 			<item name="HeadlightH7" chance="0.40" />
 		</attachments>
 		<attachments chance="1.00">
-			<item name="sedan_02_Door_1_1_Grey" chance="0.30" />
+			<item name="Sedan_02_Door_1_1_Grey" chance="0.30" />
 		</attachments>
 		<attachments chance="1.00">
 			<item name="Sedan_02_Door_1_2_Grey" chance="0.30" />
@@ -3857,115 +3810,6 @@
 		</attachments>
 	</type>
 -->
-	<type name="ttar9">
-		<attachments chance="0.4">
-			<item name="Mag_MP5_15Rnd" chance="1.00" />
-		</attachments>
-		<attachments chance="0.40">
-			<item name="M68Optic" chance="0.20" />
-			<item name="M4_T3NRDSOptic" chance="0.20" />
-			<item name="ReflexOptic" chance="0.20" />
-			<item name="ACOGOptic" chance="0.10" />
-		</attachments>	
-		<attachments chance="0.15">
-			<item name="PistolSuppressor" chance="1.00" />
-		</attachments>
-	</type>
-	<type name="ttbar">
-		<attachments chance="0.3">
-			<item name="Mag_VAL_20Rnd" chance="1.00" />
-		</attachments>		
-	</type>
-	<type name="ttr700">
-		<attachments chance="0.4">
-			<item name="ttr700mag" chance="1.00" />
-		</attachments>
-		<attachments chance="0.20">
-			<item name="HuntingOptic" chance="0.70" />
-			<item name="ESP_Hunter" chance="0.20" />
-			<item name="ESP_Long_Range" chance="0.10" />
-		</attachments>
-	</type>		
-	<type name="ttrpd">
-		<attachments chance="0.3">
-			<item name="ttrpdmag" chance="1.00" />
-		</attachments>		
-	</type>		
-	<type name="ttscarl">
-		<attachments chance="0.30">
-			<item name="Mag_CMAG_40Rnd" chance="0.15" />
-			<item name="Mag_CMAG_10Rnd" chance="0.50" />
-			<item name="Mag_CMAG_20Rnd" chance="0.70" />
-			<item name="Mag_CMAG_30Rnd" chance="1.00" />
-			<item name="Mag_STANAG_30Rnd" chance="1.00" />
-		</attachments>
-		<attachments chance="1.00">
-			<item name="ESP_SCAR_Stck_Black" chance="1.00" />
-		</attachments>
-		<attachments chance="1.00">
-			<item name="ESP_SCAR_RIS_HNDGRD_Black" chance="0.90" />
-			<item name="ESP_SCAR_URGI_HNDGRD_Black" chance="0.10"/>
-		</attachments>
-		<attachments chance="0.30">
-			<item name="M4_T3NRDSOptic" chance="0.15" />
-			<item name="ReflexOptic" chance="0.15" />
-			<item name="ACOGOptic" chance="0.15" />
-		</attachments>
-	</type>	
-	<type name="ttscarl_tan">
-		<attachments chance="0.30">
-			<item name="Mag_CMAG_40Rnd" chance="0.15" />
-			<item name="Mag_CMAG_10Rnd" chance="0.50" />
-			<item name="Mag_CMAG_20Rnd" chance="0.70" />
-			<item name="Mag_CMAG_30Rnd" chance="1.00" />
-			<item name="Mag_STANAG_30Rnd" chance="1.00" />
-		</attachments>
-		<attachments chance="1.00">
-			<item name="ESP_SCAR_Stck_Tan" chance="1.00" />
-		</attachments>
-		<attachments chance="1.00">
-			<item name="ESP_SCAR_RIS_HNDGRD_Tan" chance="0.90" />
-			<item name="ESP_SCAR_URGI_HNDGRD_Tan" chance="0.10"/>
-		</attachments>
-		<attachments chance="0.30">
-			<item name="M4_T3NRDSOptic" chance="0.15" />
-			<item name="ReflexOptic" chance="0.15" />
-			<item name="ACOGOptic" chance="0.15" />
-		</attachments>
-	</type>
-	<type name="ttstg44">
-		<attachments chance="0.3">
-			<item name="Mag_AKM_30Rnd" chance="1.00" />
-		</attachments>		
-	</type>				
-	<type name="ttp90">
-		<attachments chance="0.4">
-			<item name="ttp90mag" chance="1.00" />
-		</attachments>
-		<attachments chance="0.15">
-			<item name="PistolSuppressor" chance="1.00" />
-		</attachments>
-		<attachments chance="0.30">
-			<item name="M68Optic" chance="0.20" />
-			<item name="M4_T3NRDSOptic" chance="0.20" />
-			<item name="ReflexOptic" chance="0.30" />
-			<item name="ACOGOptic" chance="0.10" />
-		</attachments>
-	</type>
-	<type name="ttp90_tan">
-		<attachments chance="0.4">
-			<item name="ttp90mag" chance="1.00" />
-		</attachments>
-		<attachments chance="0.15">
-			<item name="PistolSuppressor" chance="1.00" />
-		</attachments>
-		<attachments chance="0.30">
-			<item name="M68Optic" chance="0.20" />
-			<item name="M4_T3NRDSOptic" chance="0.20" />
-			<item name="ReflexOptic" chance="0.30" />
-			<item name="ACOGOptic" chance="0.10" />
-		</attachments>
-	</type>
 	<type name="ots71">
 		<attachments chance="0.3">
 			<item name="Mag_MP5_15Rnd" chance="1.00" />
@@ -3991,160 +3835,6 @@
 		</attachments>
 		<attachments chance="1.00">
 			<item name="STG_AK_Junk_Stck_Junk" chance="1.00" />
-		</attachments>
-	</type>	
-	<type name="ESP_G36C">
-		<attachments chance="0.4">
-			<item name="Mag_STANAG_30Rnd" chance="1.00" />
-		</attachments>	
-		<attachments chance="0.40">
-			<item name="M4_T3NRDSOptic" chance="0.15" />
-			<item name="ReflexOptic" chance="0.15" />
-			<item name="ACOGOptic" chance="0.15" />
-		</attachments>	
-		<attachments chance="0.10">
-			<item name="TLRLight" chance="1.00" />
-		</attachments>	
-	</type>			
-		<type name="ttak458">
-		<attachments chance="1.00">
-			<item name="STG_AK_Wood_HNDGRD_Dark_Wood" chance="1.00" />
-		</attachments>
-		<attachments chance="0.30">
-			<item name="KashtanOptic" chance="0.50" />
-			<item name="PSO11Optic" chance="0.30" />
-		</attachments>
-		<attachments chance="0.30">
-			<item name="Mag_AKM_30Rnd" chance="1.00" />
-		</attachments>
-	</type>
-	<type name="ttak458_Gold">
-		<attachments chance="1.00">
-			<item name="STG_AK_Wood_HNDGRD_Dark_Wood" chance="1.00" />
-		</attachments>
-		<attachments chance="0.30">
-			<item name="KashtanOptic" chance="0.50" />
-			<item name="PSO11Optic" chance="0.30" />
-		</attachments>
-		<attachments chance="0.30">
-			<item name="Mag_AKM_30Rnd" chance="1.00" />
-		</attachments>
-	</type>
-	<type name="ttak458poli">
-		<attachments chance="1.00">
-			<item name="AK_PlasticBttstck" chance="1.00" />
-		</attachments>
-		<attachments chance="1.00">
-			<item name="AK_PlasticHndgrd" chance="1.00" />
-		</attachments>
-		<attachments chance="0.30">
-			<item name="KobraOptic" chance="0.50" />
-			<item name="PSO11Optic" chance="0.30" />
-		</attachments>
-		<attachments chance="0.85">
-			<item name="Mag_AKM_30Rnd" chance="1.00" />
-		</attachments>
-	</type>
-	<type name="ttsok94">
-		<attachments chance="1.00">
-			<item name="STG_AK_Wood_HNDGRD_Dark_Wood" chance="1.00" />
-		</attachments>
-		<attachments chance="0.30">
-			<item name="KashtanOptic" chance="0.50" />
-			<item name="PSO11Optic" chance="0.30" />
-		</attachments>
-		<attachments chance="0.30">
-			<item name="Mag_AKM_30Rnd" chance="1.00" />
-		</attachments>
-	</type>	
-	<type name="ESP_M110">
-		<attachments chance="0.20">
-			<item name="ESP_Spectre" chance="0.40" />
-			<item name="ESP_Tac_Craftsmen" chance="0.40" />
-			<item name="ESP_Hunter" chance="0.10" />
-			<item name="ESP_Long_Range" chance="0.05" />
-		</attachments>
-		<attachments chance="0.40">
-			<item name="Mag_FAL_20Rnd" chance="1.00" />
-		</attachments>
-		<attachments chance="0.10">
-			<item name="SRP_ButtstockPouch_Black" chance="1.00" />
-		</attachments>
-	</type>
-	<type name="ESP_M110_Tan">
-		<attachments chance="0.20">
-			<item name="ESP_Spectre" chance="0.40" />
-			<item name="ESP_Tac_Craftsmen" chance="0.40" />
-			<item name="ESP_Hunter" chance="0.10" />
-			<item name="ESP_Long_Range" chance="0.05" />
-		</attachments>
-		<attachments chance="0.40">
-			<item name="Mag_FAL_20Rnd" chance="1.00" />
-		</attachments>
-		<attachments chance="0.10">
-			<item name="SRP_ButtstockPouch_Linen" chance="1.00" />
-		</attachments>
-	</type>
-	<type name="ESP_M110_Green">
-		<attachments chance="0.20">
-			<item name="ESP_Spectre" chance="0.40" />
-			<item name="ESP_Tac_Craftsmen" chance="0.40" />
-			<item name="ESP_Hunter" chance="0.10" />
-			<item name="ESP_Long_Range" chance="0.05" />
-		</attachments>
-		<attachments chance="0.40">
-			<item name="Mag_FAL_20Rnd" chance="1.00" />
-		</attachments>
-		<attachments chance="0.10">
-			<item name="SRP_ButtstockPouch_Black" chance="1.00" />
-		</attachments>
-	</type>	
-	<type name="ESP_M14">
-		<attachments chance="0.30">
-			<item name="Mag_FAL_20Rnd" chance="1.00" />
-		</attachments>
-	</type>
-	<type name="ESP_M14_Black">
-		<attachments chance="0.30">
-			<item name="Mag_FAL_20Rnd" chance="1.00" />
-		</attachments>
-	</type>	
-	<type name="tt57blk">
-		<attachments chance="0.10">
-			<item name="PistolSuppressor" chance="1.00" />
-		</attachments>
-		<attachments chance="0.10">
-			<item name="TLRLight" chance="1.00" />
-		</attachments>
-		<attachments chance="0.60">
-			<item name="tt57mag" chance="1.00" />
-		</attachments>
-	</type>
-	<type name="tt57tan">
-		<attachments chance="0.10">
-			<item name="PistolSuppressor" chance="1.00" />
-		</attachments>
-		<attachments chance="0.10">
-			<item name="TLRLight" chance="1.00" />
-		</attachments>
-		<attachments chance="0.60">
-			<item name="tt57mag" chance="1.00" />
-		</attachments>
-	</type>
-	<type name="ttm9">
-		<attachments chance="0.10">
-			<item name="PistolSuppressor" chance="1.00" />
-		</attachments>
-		<attachments chance="0.10">
-			<item name="Mag_Glock_15Rnd" chance="1.00" />
-		</attachments>
-	</type>
-	<type name="ttm9_gold">
-		<attachments chance="0.10">
-			<item name="PistolSuppressor" chance="1.00" />
-		</attachments>
-		<attachments chance="0.10">
-			<item name="Mag_Glock_15Rnd" chance="1.00" />
 		</attachments>
 	</type>	
 	<type name="jmc_atv_Blue">
@@ -4410,9 +4100,6 @@
 			<item name="Mag_SVD_10Rnd" />
 		</cargo>								
 		<cargo chance="0.2">
-			<item name="Mag_FAL_10Rnd" />
-		</cargo>					
-		<cargo chance="0.2">
 			<item name="Mag_STANAG_60Rnd" />
 		</cargo>					
 		<cargo chance="0.2">
@@ -4622,11 +4309,2436 @@
             <item name="Jig" chance="0.25" />
         </attachments>
     </type>
-	<type name="junkak">
+	
+	<type name="SCARL">
 		<damage min="0.3" max="0.7" />
-		<attachments chance="0.75">
-			<item name="STG_AK_Junk_HNDGRD_Junk" chance="0.75" />
-			<item name="STG_AK_Junk_Stck_Junk" chance="0.75" />
+		<attachments chance="1.0">
+			<item name="SCAR_PrecisionBttstck" chance="0.50" />
+			<item name="SCAR_StockBttstck" chance="0.50" />
+		</attachments>
+		<attachments chance="1.0">
+			<item name="M68Optic" chance="0.30" />
+			<item name="M68Optic" chance="0.20" />
+			<item name="M4_T3NRDSOptic" chance="0.20" />
+			<item name="ReflexOptic" chance="0.20" />
+			<item name="ACOGOptic" chance="0.10" />
+		</attachments>
+		<attachments chance="0.35">
+			<item name="Mag_CMAG_40Rnd" chance="0.15" />
+			<item name="Mag_CMAG_10Rnd" chance="0.50" />
+			<item name="Mag_CMAG_20Rnd" chance="0.70" />
+			<item name="Mag_CMAG_30Rnd" chance="1.00" />
 		</attachments>
 	</type>
+	<type name="SCARL_Black">
+		<damage min="0.3" max="0.7" />
+		<attachments chance="0.40">
+			<item name="SCAR_PrecisionBttstck_Black" chance="0.50" />
+			<item name="SCAR_StockBttstck_Black" chance="0.50" />
+		</attachments>
+		<attachments chance="0.33">
+			<item name="M68Optic" chance="0.30" />
+			<item name="M68Optic" chance="0.20" />
+			<item name="M4_T3NRDSOptic" chance="0.20" />
+			<item name="ReflexOptic" chance="0.20" />
+			<item name="ACOGOptic" chance="0.10" />
+		</attachments>
+		<attachments chance="0.35">
+			<item name="Mag_CMAG_40Rnd" chance="0.15" />
+			<item name="Mag_CMAG_10Rnd" chance="0.50" />
+			<item name="Mag_CMAG_20Rnd" chance="0.70" />
+			<item name="Mag_CMAG_30Rnd" chance="1.00" />
+		</attachments>
+	</type>
+	<type name="SCARH">
+		<damage min="0.15" max="0.35" />
+		<attachments chance="1.00">
+			<item name="SCAR_PrecisionBttstck" chance="0.50" />
+			<item name="SCAR_StockBttstck" chance="0.50" />
+		</attachments>
+		<attachments chance="0.33">
+			<item name="M68Optic" chance="0.30" />
+			<item name="M68Optic" chance="0.20" />
+			<item name="M4_T3NRDSOptic" chance="0.20" />
+			<item name="ReflexOptic" chance="0.20" />
+			<item name="ACOGOptic" chance="0.10" />
+		</attachments>
+		<attachments chance="1.00">
+			<item name="Mag_SCARH_20Rnd" chance="1.00" />
+		</attachments>
+	</type>
+	<type name="SCARH_Black">
+		<damage min="0.15" max="0.35" />
+		<attachments chance="1.00">
+			<item name="SCAR_PrecisionBttstck_Black" chance="0.50" />
+			<item name="SCAR_StockBttstck_Black" chance="0.50" />
+		</attachments>
+		<attachments chance="0.33">
+			<item name="M68Optic" chance="0.30" />
+			<item name="M68Optic" chance="0.20" />
+			<item name="M4_T3NRDSOptic" chance="0.20" />
+			<item name="ReflexOptic" chance="0.20" />
+			<item name="ACOGOptic" chance="0.10" />
+		</attachments>
+		<attachments chance="1.00">
+			<item name="Mag_SCARH_20Rnd_Black" chance="1.00" />
+		</attachments>
+	</type>
+	<type name="CZ527_Black">
+		<attachments chance="0.20">
+			<item name="SportingOptic" chance="0.90" />
+			<item name="HuntingOptic" chance="0.10" />
+		</attachments>
+		<attachments chance="0.30">
+			<item name="Mag_CZ527_5rnd" chance="1.00" />
+		</attachments>
+	</type>
+	<type name="CZ527_Desert">
+		<attachments chance="0.20">
+			<item name="SportingOptic" chance="0.90" />
+			<item name="HuntingOptic" chance="0.10" />
+		</attachments>
+		<attachments chance="0.30">
+			<item name="Mag_CZ527_5rnd" chance="1.00" />
+		</attachments>
+	</type>
+	<type name="CZ527_Winter">
+		<attachments chance="0.20">
+			<item name="SportingOptic" chance="0.90" />
+			<item name="HuntingOptic" chance="0.10" />
+		</attachments>
+		<attachments chance="0.30">
+			<item name="Mag_CZ527_5rnd" chance="1.00" />
+		</attachments>
+	</type>
+	<type name="CZ527_Woodland">
+		<attachments chance="0.20">
+			<item name="SportingOptic" chance="0.90" />
+			<item name="HuntingOptic" chance="0.10" />
+		</attachments>
+		<attachments chance="0.30">
+			<item name="Mag_CZ527_5rnd" chance="1.00" />
+		</attachments>
+	</type>
+	<type name="Glock19_Tan">
+		<damage min="0.25" max="0.50" />
+		<attachments chance="0.10">
+			<item name="PistolSuppressor" chance="1.00" />
+		</attachments>
+		<attachments chance="0.05">
+			<item name="TLRLight" chance="1.00" />
+		</attachments>
+		<attachments chance="0.65">
+			<item name="Mag_Glock_15Rnd" chance="1.00" />
+		</attachments>
+	</type>
+	<type name="AKM_Gold">
+		<damage min="0.45" max="0.85" />
+		<attachments chance="1.00">
+			<item name="AK_PlasticBttstck" chance="1.00" />
+		</attachments>
+		<attachments chance="1.00">
+			<item name="AK_PlasticHndgrd" chance="1.00" />
+		</attachments>
+		<attachments chance="0.50">
+			<item name="KashtanOptic" chance="0.30" />
+			<item name="PSO11Optic" chance="0.20" />
+		</attachments>
+		<attachments chance="0.10">
+			<item name="AK_Suppressor" chance="1.00" />
+		</attachments>
+		<attachments chance="0.30">
+			<item name="Mag_AKM_30Rnd_Gold" chance="1.00" />
+		</attachments>
+	</type>
+	<type name="LeeEnfield">
+		<damage min="0.45" max="0.65" />
+		<attachments chance="0.4">
+			<item name="Mag_LeeEnfield_10Rnd" chance="1.0" />
+		</attachments>
+	</type>
+	<type name="NBCPack_Grey">
+		<damage min="0.0" max="0.32" />
+		<attachments chance="0.1">
+			<item name="NBCBootsGray" chance="1.0" />
+		</attachments>
+		<attachments chance="0.1">
+			<item name="NBCGlovesYellow" chance="1.0" />
+		</attachments>
+		<attachments chance="0.1">
+			<item name="NBCJacketGray" chance="1.0" />
+		</attachments>
+		<attachments chance="0.1">
+			<item name="NBCPantsGray" chance="1.0" />
+		</attachments>
+		<attachments chance="0.1">
+			<item name="NBCHoodGray" chance="1.0" />
+		</attachments>
+	</type>
+	<type name="NBCPack_White">
+		<damage min="0.0" max="0.32" />
+		<attachments chance="0.1">
+			<item name="NBCBootsWhite" chance="1.0" />
+		</attachments>
+		<attachments chance="0.1">
+			<item name="NBCGlovesYellow" chance="1.0" />
+		</attachments>
+		<attachments chance="0.1">
+			<item name="NBCJacketWhite" chance="1.0" />
+		</attachments>
+		<attachments chance="0.1">
+			<item name="NBCPantsWhite" chance="1.0" />
+		</attachments>
+		<attachments chance="0.1">
+			<item name="NBCHoodWhite" chance="1.0" />
+		</attachments>
+	</type>
+		<type name="NBCPack_Yellow">
+		<damage min="0.0" max="0.32" />
+		<attachments chance="0.1">
+			<item name="NBCBootsWhite" chance="1.0" />
+		</attachments>
+		<attachments chance="0.1">
+			<item name="NBCGlovesYellow" chance="1.0" />
+		</attachments>
+		<attachments chance="0.1">
+			<item name="NBCJacketWhite" chance="1.0" />
+		</attachments>
+		<attachments chance="0.1">
+			<item name="NBCPantsWhite" chance="1.0" />
+		</attachments>
+		<attachments chance="0.1">
+			<item name="NBCHoodWhite" chance="1.0" />
+		</attachments>
+	</type>
+	<!-- UPDATED FOR 1.30 -->
+<!-- FULLY UPDATED CFGSPAWNABLETYPES FOR THE MOD -->
+<!-- YOU CAN COPY PASTE AND EVERYTHING SHOULD WORK FINE -->
+<!-- DO NOT REPLACE THE VANILLA CONTENT OF YOUR CFGSPAWNABLETYPES.XML -->
+
+<!-- START ASMOND VANILLA CLOTHING SPAWNABLETYPES -->
+
+<!-- PLATE CARRIER VESTS -->
+
+	<type name="Asmond_PlateCarrierVest_Arctic">
+		<damage min="0.1" max="0.6" />
+		<attachments chance="0.85">
+			<item name="Asmond_PlateCarrierHolster_Arctic" chance="1.00" />
+		</attachments>
+		<attachments chance="0.85">
+			<item name="Asmond_PlateCarrierPouches_Arctic" chance="1.00" />
+		</attachments>
+	</type>
+
+	<type name="Asmond_PlateCarrierVest_BDU">
+		<damage min="0.1" max="0.6" />
+		<attachments chance="0.85">
+			<item name="Asmond_PlateCarrierHolster_BDU" chance="1.00" />
+		</attachments>
+		<attachments chance="0.85">
+			<item name="Asmond_PlateCarrierPouches_BDU" chance="1.00" />
+		</attachments>
+	</type>
+
+	<type name="Asmond_PlateCarrierVest_EMR">
+		<damage min="0.1" max="0.6" />
+		<attachments chance="0.85">
+			<item name="Asmond_PlateCarrierHolster_EMR" chance="1.00" />
+		</attachments>
+		<attachments chance="0.85">
+			<item name="Asmond_PlateCarrierPouches_EMR" chance="1.00" />
+		</attachments>
+	</type>
+
+	<type name="Asmond_PlateCarrierVest_Woodland">
+		<damage min="0.1" max="0.6" />
+		<attachments chance="0.85">
+			<item name="Asmond_PlateCarrierHolster_Woodland" chance="1.00" />
+		</attachments>
+		<attachments chance="0.85">
+			<item name="Asmond_PlateCarrierPouches_Woodland" chance="1.00" />
+		</attachments>
+	</type>
+
+	<type name="Asmond_PlateCarrierVest_White">
+		<damage min="0.1" max="0.6" />
+		<attachments chance="0.85">
+			<item name="Asmond_PlateCarrierHolster_White" chance="1.00" />
+		</attachments>
+		<attachments chance="0.85">
+			<item name="Asmond_PlateCarrierPouches_White" chance="1.00" />
+		</attachments>
+	</type>
+
+	<type name="Asmond_PlateCarrierVest_Brown">
+		<damage min="0.1" max="0.6" />
+		<attachments chance="0.85">
+			<item name="Asmond_PlateCarrierHolster_Brown" chance="1.00" />
+		</attachments>
+		<attachments chance="0.85">
+			<item name="Asmond_PlateCarrierPouches_Brown" chance="1.00" />
+		</attachments>
+	</type>
+
+	<type name="Asmond_PlateCarrierVest_Surpat">
+		<damage min="0.1" max="0.6" />
+		<attachments chance="0.85">
+			<item name="Asmond_PlateCarrierHolster_Surpat" chance="1.00" />
+		</attachments>
+		<attachments chance="0.85">
+			<item name="Asmond_PlateCarrierPouches_Surpat" chance="1.00" />
+		</attachments>
+	</type>
+
+	<type name="Asmond_PlateCarrierVest_DCU">
+		<damage min="0.1" max="0.6" />
+		<attachments chance="0.85">
+			<item name="Asmond_PlateCarrierHolster_DCU" chance="1.00" />
+		</attachments>
+		<attachments chance="0.85">
+			<item name="Asmond_PlateCarrierPouches_DCU" chance="1.00" />
+		</attachments>
+	</type>
+
+	<type name="Asmond_PlateCarrierVest_Multicam">
+		<damage min="0.1" max="0.6" />
+		<attachments chance="0.85">
+			<item name="Asmond_PlateCarrierHolster_Multicam" chance="1.00" />
+		</attachments>
+		<attachments chance="0.85">
+			<item name="Asmond_PlateCarrierPouches_Multicam" chance="1.00" />
+		</attachments>
+	</type>
+
+<!-- SMERSH VESTS -->
+
+        <type name="Asmond_SmershVest_ACU">
+	       <damage min="0.1" max="0.6" />
+               <attachments chance="0.50">
+            	       <item name="Asmond_SmershBag_ACU" chance="1.00" />
+               </attachments>
+        </type>
+
+        <type name="Asmond_SmershVest_EMR">
+	       <damage min="0.1" max="0.6" />
+               <attachments chance="0.50">
+            	       <item name="Asmond_SmershBag_EMR" chance="1.00" />
+               </attachments>
+        </type>
+
+        <type name="Asmond_SmershVest_Woodland">
+	       <damage min="0.1" max="0.6" />
+               <attachments chance="0.50">
+            	       <item name="Asmond_SmershBag_Woodland" chance="1.00" />
+               </attachments>
+        </type>
+
+        <type name="Asmond_SmershVest_Orel">
+	       <damage min="0.1" max="0.6" />
+               <attachments chance="0.50">
+            	       <item name="Asmond_SmershBag_Orel" chance="1.00" />
+               </attachments>
+        </type>
+
+        <type name="Asmond_SmershVest_Tan">
+	       <damage min="0.1" max="0.6" />
+               <attachments chance="0.50">
+            	       <item name="Asmond_SmershBag_Tan" chance="1.00" />
+               </attachments>
+        </type>
+
+        <type name="Asmond_SmershVest_TTSKO">
+	       <damage min="0.1" max="0.6" />
+               <attachments chance="0.50">
+            	       <item name="Asmond_SmershBag_TTSKO" chance="1.00" />
+               </attachments>
+        </type>
+
+        <type name="Asmond_SmershVest_Black">
+	       <damage min="0.1" max="0.6" />
+               <attachments chance="0.50">
+            	       <item name="Asmond_SmershBag_Black" chance="1.00" />
+               </attachments>
+        </type>
+
+        <type name="Asmond_SmershVest_Grey">
+	       <damage min="0.1" max="0.6" />
+               <attachments chance="0.50">
+            	       <item name="Asmond_SmershBag_Grey" chance="1.00" />
+               </attachments>
+        </type>
+
+        <type name="Asmond_SmershVest_Winter">
+	       <damage min="0.1" max="0.6" />
+               <attachments chance="0.50">
+            	       <item name="Asmond_SmershBag_Winter" chance="1.00" />
+               </attachments>
+        </type>
+
+        <type name="Asmond_SmershVest_Desert">
+	       <damage min="0.1" max="0.6" />
+               <attachments chance="0.50">
+            	       <item name="Asmond_SmershBag_Desert" chance="1.00" />
+               </attachments>
+        </type>
+
+<!-- GASMASKS -->
+
+	<type name="Asmond_AirborneMask_Green">
+		<damage min="0.0" max="0.35" />
+		<attachments chance="0.2">
+			<item name="GasMask_Filter" />
+		</attachments>
+	</type>
+
+	<type name="Asmond_AirborneMask_Grey">
+		<damage min="0.0" max="0.35" />
+		<attachments chance="0.2">
+			<item name="GasMask_Filter" />
+		</attachments>
+	</type>
+
+
+	<type name="Asmond_AirborneMask_White">
+		<damage min="0.0" max="0.35" />
+		<attachments chance="0.2">
+			<item name="GasMask_Filter" />
+		</attachments>
+	</type>
+
+	<type name="Asmond_AirborneMask_Camo">
+		<damage min="0.0" max="0.35" />
+		<attachments chance="0.2">
+			<item name="GasMask_Filter" />
+		</attachments>
+	</type>
+
+	<type name="Asmond_GP5GasMask_Camo">
+		<damage min="0.0" max="0.35" />
+		<attachments chance="0.2">
+			<item name="GasMask_Filter" />
+		</attachments>
+	</type>
+
+	<type name="Asmond_GP5GasMask_Black">
+		<damage min="0.0" max="0.35" />
+		<attachments chance="0.2">
+			<item name="GasMask_Filter" />
+		</attachments>
+	</type>
+
+	<type name="Asmond_GP5GasMask_Brown">
+		<damage min="0.0" max="0.35" />
+		<attachments chance="0.2">
+			<item name="GasMask_Filter" />
+		</attachments>
+	</type>
+
+<!-- GORKA HELMETS -->
+
+	<type name="Asmond_GorkaHelmet_Police">
+		<attachments chance="0.80">
+			<item name="Asmond_GorkaHelmetVisor_Police" chance="1.00" />
+		</attachments>
+	</type>
+
+	<type name="Asmond_GorkaHelmet_Grey">
+		<attachments chance="0.80">
+			<item name="Asmond_GorkaHelmetVisor_Grey" chance="1.00" />
+		</attachments>
+	</type>
+
+<!-- END ASMOND VANILLA CLOTHING SPAWNABLETYPES -->
+<!-- FULLY UPDATED CFGSPAWNABLETYPES FOR THE MOD -->
+<!-- YOU CAN COPY PASTE AND EVERYTHING SHOULD WORK -->
+<!-- DO NOT REPLACE THE CONTENT OF YOUR CFGSPAWNABLETYPES.XML -->
+
+<!-- START ASMOND VANILLA WEAPONS SPAWNABLE TYPES -->
+
+   <type name="Asmond_Crossbow_Winter"/>
+   <type name="Asmond_Crossbow_Camo"/>
+   <type name="Asmond_Crossbow_Green"/>
+
+   <type name="Asmond_1911_Malvinas">
+        <attachments chance="0.80">
+            <item name="Mag_1911_7Rnd" chance="1.00"/>
+        </attachments>
+        <attachments chance="1.00">
+            <item name="TLRLight" chance="1.00"/>
+        </attachments>
+        <attachments chance="1.00">
+            <item name="PistolSuppressor" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_1911_Black">
+        <attachments chance="0.80">
+            <item name="Asmond_Mag_1911_7Rnd_Black" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.10">
+            <item name="TLRLight" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.10">
+            <item name="PistolSuppressor" chance="0.50"/>
+            <item name="Asmond_Suppressor_Pistol_Black" chance="0.50"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_1911_YellowKing">
+        <attachments chance="1.00">
+            <item name="Asmond_Mag_1911_7Rnd_Gold" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.10">
+            <item name="TLRLight" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.10">
+            <item name="PistolSuppressor" chance="0.50"/>
+            <item name="Asmond_Suppressor_Pistol_Black" chance="0.50"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_CZ75_Wooden">
+        <attachments chance="0.80">
+            <item name="Mag_CZ75_15Rnd" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.20">
+            <item name="FNP45_MRDSOptic" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.20">
+            <item name="TLRLight" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.10">
+            <item name="PistolSuppressor" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_CZ75_Silver">
+        <attachments chance="0.80">
+            <item name="Mag_CZ75_15Rnd" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.20">
+            <item name="FNP45_MRDSOptic" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.20">
+            <item name="TLRLight" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.10">
+            <item name="PistolSuppressor" chance="1.00"/>
+        </attachments>
+    </type>
+
+   <type name="Asmond_Deagle_Beige">
+        <attachments chance="0.60">
+            <item name="Mag_Deagle_9rnd" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.50">
+            <item name="PistolOptic" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.20">
+            <item name="PistolSuppressor" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_Deagle_Black">
+        <attachments chance="0.60">
+            <item name="Mag_Deagle_9rnd" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.50">
+            <item name="PistolOptic" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.20">
+            <item name="Asmond_Suppressor_Pistol_Black" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_FAMAS_Black">
+	<damage min="0.3" max="0.7" />
+	<attachments chance="0.75">
+	    <item name="Asmond_Mag_FAMAS_25Rnd_Black" chance="1.0" />
+	</attachments>
+    </type>
+
+    <type name="Asmond_FNX_Desert">
+	<attachments chance="0.80">
+            <item name="Mag_FNX45_15Rnd" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.30">
+            <item name="Asmond_Optic_MiniSight_Tan" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.30">
+            <item name="TLRLight" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.10">
+            <item name="Asmond_Suppressor_Pistol_Tan" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_FNX_Black">
+	<attachments chance="0.80">
+            <item name="Mag_FNX45_15Rnd" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.30">
+            <item name="Asmond_Optic_MiniSight_Black" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.30">
+            <item name="TLRLight" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.10">
+            <item name="Asmond_Suppressor_Pistol_Black" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_Glock_Desert">
+        <attachments chance="0.80">
+            <item name="Mag_Glock_15Rnd" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.30">
+            <item name="Asmond_Optic_MiniSight_Tan" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.40">
+            <item name="TLRLight" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.05">
+            <item name="Asmond_Suppressor_Pistol_Tan" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_Glock_Green">
+        <attachments chance="0.80">
+            <item name="Mag_Glock_15Rnd" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.30">
+            <item name="FNP45_MRDSOptic" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.40">
+            <item name="TLRLight" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.05">
+            <item name="PistolSuppressor" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_Glock_Grey">
+        <attachments chance="0.80">
+            <item name="Mag_Glock_15Rnd" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.30">
+            <item name="FNP45_MRDSOptic" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.40">
+            <item name="TLRLight" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.05">
+            <item name="PistolSuppressor" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_LongHorn_Black">
+        <attachments chance="1.00">
+	<item name="PistolOptic" chance="1.00"/>
+	</attachments>
+    </type>
+
+    <type name="Asmond_LongHorn_Brown">
+        <attachments chance="1.00">
+	<item name="PistolOptic" chance="1.00"/>
+	</attachments>
+    </type>
+
+    <type name="Asmond_Magnum_Black"/>
+    <type name="Asmond_Magnum_Ivory"/>
+    <type name="Asmond_Magnum_Brown"/>
+
+    <type name="Asmond_SawedoffMagnum_Black"/>
+    <type name="Asmond_SawedoffMagnum_Ivory"/>
+    <type name="Asmond_SawedoffMagnum_Brown"/>
+
+    <type name="Asmond_IJ70_Beige">
+        <attachments chance="0.90">
+            <item name="Mag_IJ70_8Rnd" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.10">
+            <item name="PistolSuppressor" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_IJ70_Red">
+        <attachments chance="0.90">
+            <item name="Mag_IJ70_8Rnd" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.10">
+            <item name="PistolSuppressor" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_Luger_Beige">
+        <attachments chance="0.90">
+            <item name="Mag_Luger_8Rnd" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_Luger_Gold">
+        <attachments chance="1.00">
+            <item name="Mag_Luger_8Rnd" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_MKII_Wood">
+        <attachments chance="0.90">
+            <item name="Mag_MKII_10Rnd" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_MKII_Black">
+        <attachments chance="0.90">
+            <item name="Mag_MKII_10Rnd" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_P1_Wooden">
+        <attachments chance="0.90">
+            <item name="Mag_P1_8Rnd" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_P1_Black">
+        <attachments chance="0.90">
+            <item name="Mag_P1_8Rnd" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_AKS74U_Desert">
+	<attachments chance="1.00">
+             <item name="Asmond_AK_PlasticBttstck_Desert" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.40">
+             <item name="Asmond_Mag_AK74_30Rnd_Tan" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_AKS74U_Black">
+	<attachments chance="1.00">
+             <item name="Asmond_AK_WoodBttstck_Yellow" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.40">
+             <item name="Asmond_Mag_AK74_30Rnd_Black" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_AKS74U_Camo">
+	<attachments chance="1.00">
+             <item name="Asmond_AK_WoodBttstck_DarkWood" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.40">
+             <item name="Asmond_Mag_AK74_30Rnd_Green" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_AKS74U_Grey">
+    <attachments chance="1.00">
+            <item name="Asmond_AK_WoodBttstck_DarkWood" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.40">
+            <item name="Asmond_Mag_AK74_30Rnd_Black" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_AKS74U_Winter">
+    <attachments chance="1.00">
+            <item name="Asmond_AK_PlasticBttstck_Grey" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.40">
+            <item name="Asmond_Mag_AK74_30Rnd_Winter" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_AUGShort_Green">
+        <attachments chance="1.00">
+            <item name="Mag_Aug_30Rnd" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_AUGShort_Grey">
+        <attachments chance="1.00">
+            <item name="Mag_Aug_30Rnd" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_AUGShort_Black">
+        <attachments chance="1.00">
+            <item name="Mag_Aug_30Rnd" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_AUGShort_Beige">
+        <attachments chance="1.00">
+            <item name="Mag_Aug_30Rnd" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_MP18_Black">
+        <attachments chance="0.80">
+            <item name="Mag_Luger_8Rnd" chance="0.70"/>
+            <item name="Mag_MP18_Drum32Rnd" chance="0.30"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_MP18_Yellow">
+        <attachments chance="0.80">
+            <item name="Mag_Luger_8Rnd" chance="0.70"/>
+            <item name="Mag_MP18_Drum32Rnd" chance="0.30"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_PP19_Red">
+	<attachments chance="0.15">
+	<item name="PistolSuppressor" chance="1.00"/>
+	</attachments>
+	<attachments chance="1.00">
+	<item name="Asmond_PP19_Buttstock_Red" chance="1.00"/>
+	</attachments>
+	<attachments chance="0.25">
+	<item name="PSO11Optic" chance="0.30"/>
+	<item name="PSO1Optic" chance="0.30"/>
+	<item name="KobraOptic" chance="0.40"/>
+	</attachments>
+	<attachments chance="0.20">
+	<item name="Mag_PP19_64Rnd" chance="1.00"/>
+	</attachments>
+    </type>
+
+   <type name="Asmond_PP19_Black">
+	<attachments chance="0.15">
+	<item name="PistolSuppressor" chance="1.00"/>
+	</attachments>
+	<attachments chance="1.00">
+	<item name="Asmond_PP19_Buttstock_Black" chance="1.00"/>
+	</attachments>
+	<attachments chance="0.25">
+	<item name="PSO11Optic" chance="0.30"/>
+	<item name="PSO1Optic" chance="0.30"/>
+	<item name="KobraOptic" chance="0.40"/>
+	</attachments>
+	<attachments chance="0.20">
+	<item name="Asmond_Mag_PP19_Black" chance="1.00"/>
+	</attachments>
+    </type>
+
+    <type name="Asmond_CZ61_Black">
+        <attachments chance="0.40">
+            <item name="Mag_CZ61_20Rnd" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.10">
+            <item name="Asmond_Suppressor_Pistol_Black" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_CZ61_Sand">
+        <attachments chance="0.40">
+            <item name="Mag_CZ61_20Rnd" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.10">
+            <item name="PistolSuppressor" chance="1.00"/>
+        </attachments>
+    </type>
+    <type name="Asmond_MP5K_Wooden">
+        <attachments chance="1.00">
+            <item name="Asmond_MP5K_Bttstck_Wooden" chance="1.00"/>
+        </attachments>
+        <attachments chance="1.00">
+            <item name="Asmond_MP5K_PlasticHndgrd_Wooden" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.50">
+            <item name="Mag_MP5_15Rnd" chance="0.60"/>
+            <item name="Mag_MP5_30Rnd" chance="0.40"/>
+        </attachments>
+        <attachments chance="0.20">
+            <item name="ReflexOptic" chance="0.70"/>
+            <item name="M4_T3NRDSOptic" chance="0.10"/>
+            <item name="M68Optic" chance="0.10"/>
+            <item name="ACOGOptic" chance="0.10"/>
+        </attachments>
+        <attachments chance="1.00">
+            <item name="MP5_Compensator" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_MP5K_Sand">
+        <attachments chance="1.00">
+            <item name="Asmond_MP5K_Bttstck_Sand" chance="1.00"/>
+        </attachments>
+        <attachments chance="1.00">
+            <item name="Asmond_MP5K_PlasticHndgrd_Sand" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.50">
+            <item name="Mag_MP5_15Rnd" chance="0.60"/>
+            <item name="Mag_MP5_30Rnd" chance="0.40"/>
+        </attachments>
+        <attachments chance="0.20">
+            <item name="Asmond_Optic_Reflex_Tan" chance="0.70"/>
+            <item name="M4_T3NRDSOptic" chance="0.10"/>
+            <item name="M68Optic" chance="0.10"/>
+            <item name="ACOGOptic" chance="0.10"/>
+        </attachments>
+        <attachments chance="0.50">
+            <item name="Asmond_Suppressor_Pistol_Tan" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_MP5K_Black">
+        <attachments chance="1.00">
+            <item name="Asmond_MP5K_Bttstck_Black" chance="1.00"/>
+        </attachments>
+        <attachments chance="1.00">
+            <item name="Asmond_MP5K_PlasticHndgrd_Black" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.50">
+            <item name="Mag_MP5_15Rnd" chance="0.60"/>
+            <item name="Mag_MP5_30Rnd" chance="0.40"/>
+        </attachments>
+        <attachments chance="0.20">
+            <item name="Asmond_Optic_Reflex_Black" chance="0.70"/>
+            <item name="M4_T3NRDSOptic" chance="0.10"/>
+            <item name="M68Optic" chance="0.10"/>
+            <item name="ACOGOptic" chance="0.10"/>
+        </attachments>
+        <attachments chance="0.50">
+            <item name="Asmond_Suppressor_Pistol_Black" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_UMP45_Sand">
+	<attachments chance="0.40">
+            <item name="Mag_UMP_25Rnd" chance="0.50"/>
+            <item name="Asmond_Mag_UMP_25Rnd_Sand" chance="0.50"/>
+        </attachments>
+        <attachments chance="0.70">
+            <item name="ReflexOptic" chance="0.38"/>
+            <item name="M4_T3NRDSOptic" chance="0.27"/>
+            <item name="M68Optic" chance="0.20"/>
+            <item name="ACOGOptic" chance="0.15"/>
+        </attachments>
+        <attachments chance="0.30">
+            <item name="Asmond_Suppressor_Pistol_Tan" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_UMP45_Green">
+	<attachments chance="0.40">
+            <item name="Mag_UMP_25Rnd" chance="0.50"/>
+            <item name="Asmond_Mag_UMP_25Rnd_Green" chance="0.50"/>
+        </attachments>
+        <attachments chance="0.70">
+            <item name="ReflexOptic" chance="0.38"/>
+            <item name="M4_T3NRDSOptic" chance="0.27"/>
+            <item name="M68Optic" chance="0.20"/>
+            <item name="ACOGOptic" chance="0.15"/>
+        </attachments>
+        <attachments chance="0.30">
+            <item name="PistolSuppressor" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_UMP45_Grey">
+	<attachments chance="0.40">
+            <item name="Mag_UMP_25Rnd" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.70">
+            <item name="ReflexOptic" chance="0.38"/>
+            <item name="M4_T3NRDSOptic" chance="0.27"/>
+            <item name="M68Optic" chance="0.20"/>
+            <item name="ACOGOptic" chance="0.15"/>
+        </attachments>
+        <attachments chance="0.30">
+            <item name="PistolSuppressor" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_UMP45_Winter">
+	<attachments chance="0.40">
+            <item name="Mag_UMP_25Rnd" chance="0.50"/>
+            <item name="Asmond_Mag_UMP_25Rnd_Winter" chance="0.50"/>
+        </attachments>
+        <attachments chance="0.70">
+            <item name="ReflexOptic" chance="0.38"/>
+            <item name="M4_T3NRDSOptic" chance="0.27"/>
+            <item name="M68Optic" chance="0.20"/>
+            <item name="ACOGOptic" chance="0.15"/>
+        </attachments>
+        <attachments chance="0.30">
+            <item name="PistolSuppressor" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_Vikhr_Red">
+        <attachments chance="0.40">
+            <item name="KobraOptic" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.40">
+            <item name="Asmond_Mag_Vikhr_30Rnd_Red" chance="0.50"/>
+            <item name="Asmond_Mag_VAL_20Rnd_Red" chance="0.50"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_Vikhr_Winter">
+        <attachments chance="0.40">
+            <item name="KobraOptic" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.40">
+	<item name="Mag_VAL_20Rnd" chance="0.50"/>
+	<item name="Mag_Vikhr_30Rnd" chance="0.50"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_PM73Rak_Black">
+	<attachments chance="0.30">
+		<item name="Mag_PM73_15Rnd" chance="0.80" />
+		<item name="Mag_PM73_25Rnd" chance="0.20" />
+	</attachments>
+    </type>
+
+    <type name="Asmond_Izh18Shotgun_RedWood"/>
+    <type name="Asmond_SawedoffIzh18Shotgun_RedWood"/>
+
+    <type name="Asmond_Izh18Shotgun_Black"/>
+    <type name="Asmond_SawedoffIzh18Shotgun_Black"/>
+
+    <type name="Asmond_IZH43Shotgun_DarkWood"/>
+    <type name="Asmond_SawedoffIzh43Shotgun_DarkWood"/>
+
+    <type name="Asmond_IZH43Shotgun_RedWood"/>
+    <type name="Asmond_SawedoffIzh43Shotgun_RedWood"/>
+
+    <type name="Asmond_IZH43Shotgun_Green"/>
+    <type name="Asmond_SawedoffIzh43Shotgun_Green"/>
+
+    <type name="Asmond_MP133_Black">
+        <attachments chance="0.05">
+            <item name="FNP45_MRDSOptic" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_MP133_Beige">
+        <attachments chance="0.20">
+            <item name="Asmond_Optic_MiniSight_Tan" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_MP133_RedWood">
+        <attachments chance="0.50">
+            <item name="Asmond_Optic_MiniSight_Black" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_R12_Wooden">
+	<attachments chance="0.80">
+	<item name="UniversalLight" chance="1.00"/>
+	</attachments>
+	<attachments chance="0.30">
+	<item name="ReflexOptic" chance="1.00"/>
+	</attachments>
+    </type>
+
+    <type name="Asmond_R12_RedWood">
+	<attachments chance="0.80">
+	<item name="UniversalLight" chance="1.00"/>
+	</attachments>
+	<attachments chance="0.30">
+	<item name="Asmond_Optic_Reflex_Black" chance="0.50"/>
+    <item name="Asmond_Optic_Reflex_Black" chance="0.50"/>
+	</attachments>
+    </type>
+
+    <type name="Asmond_R12_SledgeHammer">
+	<attachments chance="0.80">
+	<item name="UniversalLight" chance="1.00"/>
+	</attachments>
+	<attachments chance="0.50">
+	<item name="M68Optic" chance="1.00"/>
+	</attachments>
+    </type>
+
+    <type name="Asmond_Saiga_Red">
+        <attachments chance="1.00">
+        <item name="Asmond_Saiga_Red_Bttstck" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.40">
+        <item name="Mag_Saiga_5Rnd" chance="0.60"/>
+        <item name="Mag_Saiga_8Rnd" chance="0.30"/>
+        <item name="Mag_Saiga_Drum20Rnd" chance="0.10"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_SCARH_Camo">
+		<damage min="0.45" max="0.85" />
+		<attachments chance="1.00">
+			<item name="Asmond_SCAR_StockBttstck_Black" chance="1.00" />
+		</attachments>
+		<attachments chance="0.33">
+			<item name="Asmond_Optic_Reflex_Black" chance="1.00" />
+		</attachments>
+		<attachments chance="0.60">
+			<item name="Mag_SCARH_20Rnd" chance="0.50" />
+			<item name="Asmond_Mag_SCARH_20Rnd_Camo" chance="0.50" />
+		</attachments>
+	</type>
+
+    <type name="Asmond_SCARH_Green">
+		<damage min="0.45" max="0.85" />
+		<attachments chance="1.00">
+			<item name="SCAR_StockBttstck" chance="1.00" />
+		</attachments>
+		<attachments chance="0.33">
+			<item name="Asmond_Optic_Reflex_Black" chance="1.00" />
+		</attachments>
+		<attachments chance="0.60">
+			<item name="Mag_SCARH_20Rnd" chance="1.00" />
+		</attachments>
+	</type>
+
+    <type name="Asmond_SCARH_Winter">
+		<damage min="0.45" max="0.85" />
+		<attachments chance="1.00">
+			<item name="Asmond_SCAR_PrecisionBttstck_Winter" chance="1.00" />
+		</attachments>
+		<attachments chance="0.33">
+			<item name="Asmond_Optic_Reflex_Black" chance="1.00" />
+		</attachments>
+		<attachments chance="0.60">
+			<item name="Mag_SCARH_20Rnd" chance="1.00" />
+		</attachments>
+	</type>
+
+    <type name="Asmond_AK74_Black">
+        <attachments chance="1.00">
+	<item name="Asmond_AK_WoodBttstck_DarkWood" chance="1.00"/>
+        </attachments>
+        <attachments chance="1.00">
+	<item name="Asmond_AK_WoodHndgrd_DarkWood" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.70">
+        <item name="Asmond_Mag_AK74_30Rnd_Black" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.30">
+        <item name="PSO6Optic" chance="0.20"/>
+        <item name="Asmond_Optic_PSO1_Black" chance="0.20"/>
+        <item name="KobraOptic" chance="0.20"/>
+        <item name="KashtanOptic" chance="0.20"/>
+        <item name="PSO1Optic" chance="0.20"/>
+        </attachments>
+        <attachments chance="0.10">
+        <item name="AK_Bayonet" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_AK74_Camo">
+        <attachments chance="1.00">
+	<item name="Asmond_AK_PlasticBttstck_CamoII" chance="1.00"/>
+        </attachments>
+        <attachments chance="1.00">
+	<item name="Asmond_AK_PlasticHndgrd_CamoII" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.70">
+        <item name="Asmond_Mag_AK74_30Rnd_Green" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.30">
+        <item name="PSO6Optic" chance="0.20"/>
+        <item name="Asmond_Optic_PSO1_Black" chance="0.20"/>
+        <item name="KobraOptic" chance="0.20"/>
+        <item name="KashtanOptic" chance="0.20"/>
+        <item name="PSO1Optic" chance="0.20"/>
+        </attachments>
+        <attachments chance="0.10">
+        <item name="AK_Bayonet" chance="1.00"/>
+        </attachments>
+    </type>
+
+   <type name="Asmond_AK74_Combatant">
+        <attachments chance="1.00">
+	<item name="Asmond_AK_AKS74UBttstck_Black" chance="1.00"/>
+        </attachments>
+        <attachments chance="1.00">
+	<item name="Asmond_AK_PlasticHndgrd_Camo" chance="0.50"/>
+	<item name="Asmond_AK_PlasticHndgrd_Tan" chance="0.50"/>
+        </attachments>
+        <attachments chance="0.70">
+        <item name="Asmond_Mag_AK74_30Rnd_Black" chance="0.50"/>
+        <item name="Asmond_Mag_AK74_30Rnd_Tan" chance="0.50"/>
+        </attachments>
+        <attachments chance="0.30">
+        <item name="Asmond_Optic_PSO1_Black" chance="0.20"/>
+        <item name="PSO6Optic" chance="0.20"/>
+        <item name="KobraOptic" chance="0.20"/>
+        <item name="KashtanOptic" chance="0.20"/>
+        <item name="PSO1Optic" chance="0.20"/>
+        </attachments>
+        <attachments chance="0.20">
+        <item name="Asmond_Suppressor_EAST_Black" chance="1.00"/>
+        </attachments>
+    </type>
+
+   <type name="Asmond_AK74_Rusted">
+        <attachments chance="1.00">
+	<item name="Asmond_AK_WoodBttstck_Natural" chance="1.00"/>
+        </attachments>
+        <attachments chance="1.00">
+	<item name="Asmond_AK_WoodHndgrd_Natural" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.70">
+        <item name="Asmond_Mag_AK74_30Rnd_Black" chance="0.90"/>
+        <item name="Asmond_Mag_AK74_45Rnd_Black_Taped" chance="0.10"/>
+        </attachments>
+        <attachments chance="0.30">
+        <item name="PSO6Optic" chance="0.40"/>
+        <item name="KobraOptic" chance="0.20"/>
+        <item name="KashtanOptic" chance="0.20"/>
+        <item name="PSO1Optic" chance="0.20"/>
+        </attachments>
+        <attachments chance="0.10">
+        <item name="AK_Bayonet" chance="1.00"/>
+        </attachments>
+    </type>
+
+   <type name="Asmond_AK74_Winter">
+        <attachments chance="1.00">
+	<item name="Asmond_AK_FoldingBttstck_Winter" chance="0.50"/>
+	<item name="Asmond_AK_AKS74UBttstck_Winter" chance="0.50"/>
+        </attachments>
+        <attachments chance="1.00">
+	<item name="Asmond_AK_PlasticHndgrd_Winter" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.70">
+        <item name="Asmond_Mag_AK74_30Rnd_Black" chance="0.50"/>
+        <item name="Asmond_Mag_AK74_30Rnd_Winter" chance="0.50"/>
+        </attachments>
+        <attachments chance="0.30">
+        <item name="PSO6Optic" chance="0.40"/>
+        <item name="KobraOptic" chance="0.20"/>
+        <item name="KashtanOptic" chance="0.20"/>
+        <item name="PSO1Optic" chance="0.20"/>
+        </attachments>
+        <attachments chance="0.20">
+        <item name="Asmond_Suppressor_EAST_Winter" chance="1.00"/>
+        </attachments>
+    </type>
+
+   <type name="Asmond_AK74_Desert">
+        <attachments chance="1.00">
+	<item name="Asmond_AK_PlasticBttstck_Desert" chance="1.00"/>
+        </attachments>
+        <attachments chance="1.00">
+	<item name="Asmond_AK_PlasticHndgrd_Desert" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.70">
+        <item name="Asmond_Mag_AK74_30Rnd_Tan" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.50">
+        <item name="PSO6Optic" chance="0.40"/>
+        <item name="KobraOptic" chance="0.20"/>
+        <item name="KashtanOptic" chance="0.20"/>
+        <item name="PSO1Optic" chance="0.20"/>
+        </attachments>
+        <attachments chance="0.10">
+        <item name="AK_Bayonet" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_AK101_Black">
+   	<attachments chance="1.00">
+        <item name="Asmond_AK_PlasticBttstck_Black" chance="1.00"/>
+        </attachments>
+        <attachments chance="1.00">
+        <item name="Asmond_AK_PlasticHndgrd_Black" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.80">
+        <item name="Asmond_Mag_AK101_30Rnd_Black" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.10">
+        <item name="PSO6Optic" chance="0.25"/>
+        <item name="KobraOptic" chance="0.25"/>
+        <item name="KashtanOptic" chance="0.25"/>
+        <item name="PSO1Optic" chance="0.25"/>
+        </attachments>
+        <attachments chance="0.20">
+        <item name="Asmond_Suppressor_EAST_Black" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_AK101_Desert">
+   	<attachments chance="1.00">
+        <item name="Asmond_AK_PlasticBttstck_Desert" chance="1.00"/>
+        </attachments>
+        <attachments chance="1.00">
+        <item name="Asmond_AK_PlasticHndgrd_Desert" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.80">
+        <item name="Asmond_Mag_AK101_30Rnd_Desert" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.10">
+        <item name="PSO6Optic" chance="0.25"/>
+        <item name="KobraOptic" chance="0.25"/>
+        <item name="KashtanOptic" chance="0.25"/>
+        <item name="PSO1Optic" chance="0.25"/>
+        </attachments>
+        <attachments chance="0.20">
+        <item name="Asmond_Suppressor_EAST_Black" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_AK101_Camo">
+   	<attachments chance="1.00">
+        <item name="Asmond_AK_PlasticBttstck_CamoII" chance="1.00"/>
+        </attachments>
+        <attachments chance="1.00">
+        <item name="Asmond_AK_PlasticHndgrd_CamoII" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.80">
+        <item name="Asmond_Mag_AK101_30Rnd_Camo" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.10">
+        <item name="PSO6Optic" chance="0.25"/>
+        <item name="KobraOptic" chance="0.25"/>
+        <item name="KashtanOptic" chance="0.25"/>
+        <item name="PSO1Optic" chance="0.25"/>
+        </attachments>
+        <attachments chance="0.20">
+        <item name="Asmond_Suppressor_EAST_Black" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_AK101_Winter">
+   	<attachments chance="1.00">
+        <item name="Asmond_AK_PlasticBttstck_Winter" chance="1.00"/>
+        </attachments>
+        <attachments chance="1.00">
+        <item name="Asmond_AK_RailHndgrd_Winter" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.40">
+        <item name="Asmond_Mag_AK101_30Rnd_Winter" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.10">
+        <item name="PSO6Optic" chance="0.25"/>
+        <item name="KobraOptic" chance="0.25"/>
+        <item name="KashtanOptic" chance="0.25"/>
+        <item name="PSO1Optic" chance="0.25"/>
+        </attachments>
+        <attachments chance="0.20">
+        <item name="Asmond_Suppressor_EAST_Winter" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_AK101_Wine">
+   	<attachments chance="1.00">
+        <item name="AK_PlasticBttstck" chance="1.00"/>
+        </attachments>
+        <attachments chance="1.00">
+        <item name="Asmond_AK_PlasticHndgrd_Wine" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.80">
+        <item name="Mag_AK101_30Rnd" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.10">
+        <item name="PSO6Optic" chance="0.25"/>
+        <item name="KobraOptic" chance="0.25"/>
+        <item name="KashtanOptic" chance="0.25"/>
+        <item name="PSO1Optic" chance="0.25"/>
+        </attachments>
+        <attachments chance="0.10">
+        <item name="AK_Bayonet" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_AK101_Grey">
+   	<attachments chance="1.00">
+        <item name="Asmond_AK_PlasticBttstck_Grey" chance="1.00"/>
+        </attachments>
+        <attachments chance="1.00">
+        <item name="Asmond_AK_PlasticHndgrd_Grey" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.80">
+        <item name="Mag_AK101_30Rnd" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.10">
+        <item name="PSO6Optic" chance="0.25"/>
+        <item name="KobraOptic" chance="0.25"/>
+        <item name="KashtanOptic" chance="0.25"/>
+        <item name="PSO1Optic" chance="0.25"/>
+        </attachments>
+        <attachments chance="0.10">
+        <item name="AK_Bayonet" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_AKM_Black">
+        <attachments chance="1.00">
+        <item name="Asmond_AK_WoodBttstck_Yellow" chance="1.00"/>
+        </attachments>
+        <attachments chance="1.00">
+        <item name="Asmond_AK_WoodHndgrd_Yellow" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.60">
+        <item name="Mag_AKM_Palm30Rnd" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.30">
+        <item name="Asmond_Optic_PSO1_Black" chance="0.20"/>
+        <item name="PSO6Optic" chance="0.20"/>
+        <item name="KobraOptic" chance="0.20"/>
+        <item name="KashtanOptic" chance="0.20"/>
+        <item name="PSO1Optic" chance="0.20"/>
+        </attachments>
+        <attachments chance="0.20">
+        <item name="Asmond_Suppressor_EAST_Black" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_AKM_Camo">
+        <attachments chance="1.00">
+        <item name="Asmond_AK_WoodBttstck_Camo" chance="1.00"/>
+        </attachments>
+        <attachments chance="1.00">
+        <item name="Asmond_AK_WoodHndgrd_Camo" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.60">
+        <item name="Asmond_Mag_AKM_Palm30Rnd_Green" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.20">
+        <item name="PSO6Optic" chance="0.25"/>
+        <item name="KobraOptic" chance="0.25"/>
+        <item name="KashtanOptic" chance="0.25"/>
+        <item name="PSO1Optic" chance="0.25"/>
+        </attachments>
+        <attachments chance="0.10">
+        <item name="AK_Bayonet" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_AKM_Brown">
+        <attachments chance="1.00">
+        <item name="Asmond_AK_WoodBttstck_DarkWood" chance="1.00"/>
+        </attachments>
+        <attachments chance="1.00">
+        <item name="Asmond_AK_WoodHndgrd_DarkWood" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.60">
+        <item name="Mag_AKM_30Rnd" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.20">
+        <item name="PSO6Optic" chance="0.25"/>
+        <item name="KobraOptic" chance="0.25"/>
+        <item name="KashtanOptic" chance="0.25"/>
+        <item name="PSO1Optic" chance="0.25"/>
+        </attachments>
+        <attachments chance="0.10">
+        <item name="AK_Bayonet" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_AKM_Winter">
+        <attachments chance="1.00">
+        <item name="Asmond_AK_FoldingBttstck_Winter" chance="1.00"/>
+        </attachments>
+        <attachments chance="1.00">
+        <item name="AK_RailHndgrd" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.60">
+        <item name="Asmond_Mag_AKM_30Rnd_Winter" chance="0.50"/>
+        <item name="Asmond_Mag_AKM_Palm30Rnd_Winter" chance="0.50"/>
+        </attachments>
+        <attachments chance="0.20">
+        <item name="PSO6Optic" chance="0.25"/>
+        <item name="KobraOptic" chance="0.25"/>
+        <item name="KashtanOptic" chance="0.25"/>
+        <item name="PSO1Optic" chance="0.25"/>
+        </attachments>
+        <attachments chance="0.10">
+        <item name="AK_Bayonet" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_ASVAL_Red">
+        <attachments chance="1.00">
+            <item name="UniversalLight" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.30">
+            <item name="ReflexOptic" chance="0.38"/>
+            <item name="M4_T3NRDSOptic" chance="0.27"/>
+            <item name="M68Optic" chance="0.20"/>
+            <item name="ACOGOptic" chance="0.15"/>
+        </attachments>
+        <attachments chance="0.80">
+            <item name="Asmond_Mag_VSS_10Rnd_Red" chance="0.33"/>
+            <item name="Asmond_Mag_Vikhr_30Rnd_Red" chance="0.33"/>
+            <item name="Asmond_Mag_VAL_20Rnd_Red" chance="0.33"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_ASVAL_Grey">
+        <attachments chance="1.00">
+            <item name="UniversalLight" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.30">
+            <item name="ReflexOptic" chance="0.38"/>
+            <item name="M4_T3NRDSOptic" chance="0.27"/>
+            <item name="M68Optic" chance="0.20"/>
+            <item name="ACOGOptic" chance="0.15"/>
+        </attachments>
+        <attachments chance="0.20">
+            <item name="Mag_VSS_10Rnd" chance="0.40"/>
+            <item name="Mag_VAL_20Rnd" chance="0.60"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_ASVAL_Moss">
+        <attachments chance="1.00">
+            <item name="UniversalLight" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.30">
+            <item name="ReflexOptic" chance="0.38"/>
+            <item name="M4_T3NRDSOptic" chance="0.27"/>
+            <item name="M68Optic" chance="0.20"/>
+            <item name="ACOGOptic" chance="0.15"/>
+        </attachments>
+        <attachments chance="0.20">
+            <item name="Mag_VSS_10Rnd" chance="0.40"/>
+            <item name="Mag_VAL_20Rnd" chance="0.60"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_ASVAL_Stalker">
+        <attachments chance="1.00">
+            <item name="UniversalLight" chance="1.00"/>
+        </attachments>
+        <attachments chance="1.00">
+            <item name="ReflexOptic" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.20">
+            <item name="Mag_VSS_10Rnd" chance="0.40"/>
+            <item name="Mag_VAL_20Rnd" chance="0.60"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_ASVAL_Loner">
+        <attachments chance="1.00">
+            <item name="UniversalLight" chance="1.00"/>
+        </attachments>
+        <attachments chance="1.00">
+            <item name="Asmond_Optic_Reflex_Black" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.20">
+            <item name="Mag_VSS_10Rnd" chance="0.40"/>
+            <item name="Mag_VAL_20Rnd" chance="0.60"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_AUG_Green">
+        <attachments chance="0.25">
+	<item name="Mag_Aug_30Rnd" chance="0.50"/>
+	<item name="Asmond_Mag_M4A1_30Rnd_Green" chance="0.50"/>
+	</attachments>
+	<attachments chance="0.30">
+	<item name="M68Optic" chance="0.25"/>
+	<item name="M4_T3NRDSOptic" chance="0.25"/>
+	<item name="ReflexOptic" chance="0.25"/>
+	<item name="ACOGOptic" chance="0.25"/>
+	</attachments>	
+	<attachments chance="0.10">
+	<item name="UniversalLight" chance="1.00"/>
+	</attachments>
+	<attachments chance="0.10">
+	<item name="Asmond_Suppressor_NATO_Green" chance="1.00"/>
+	</attachments>
+    </type>
+
+    <type name="Asmond_AUG_Beige">
+        <attachments chance="0.25">
+	<item name="Mag_Aug_30Rnd" chance="0.50"/>
+	<item name="Asmond_Optic_Reflex_Tan" chance="0.50"/>
+	<item name="M68Optic" chance="0.50"/>
+	</attachments>
+	<attachments chance="0.30">
+	<item name="BUISOptic" chance="0.25"/>
+	<item name="M4_T3NRDSOptic" chance="0.25"/>
+	<item name="ReflexOptic" chance="0.25"/>
+	<item name="ACOGOptic" chance="0.25"/>
+	</attachments>	
+	<attachments chance="0.10">
+	<item name="UniversalLight" chance="1.00"/>
+	</attachments>
+	<attachments chance="0.10">
+	<item name="Asmond_Suppressor_NATO_Tan" chance="1.00"/>
+	</attachments>
+    </type>
+
+    <type name="Asmond_AUG_Grey">
+        <attachments chance="0.25">
+	<item name="Mag_Aug_30Rnd" chance="1.00"/>
+	</attachments>
+	<attachments chance="0.30">
+	<item name="BUISOptic" chance="0.25"/>
+	<item name="M4_T3NRDSOptic" chance="0.25"/>
+	<item name="ReflexOptic" chance="0.25"/>
+	<item name="ACOGOptic" chance="0.25"/>
+	</attachments>	
+	<attachments chance="0.10">
+	<item name="UniversalLight" chance="1.00"/>
+	</attachments>
+    </type>
+
+    <type name="Asmond_AUG_Black">
+       <attachments chance="0.25">
+        <item name="Mag_Aug_30Rnd" chance="0.25"/>
+        <item name="Mag_CMAG_30Rnd" chance="0.25"/>
+        <item name="Mag_CMAG_40Rnd" chance="0.25"/>
+        <item name="Asmond_Mag_M4A1_40Rnd_Black" chance="0.25"/>
+        </attachments>
+        <attachments chance="0.30">
+	<item name="BUISOptic" chance="0.25"/>
+	<item name="M4_T3NRDSOptic" chance="0.25"/>
+	<item name="ReflexOptic" chance="0.25"/>
+	<item name="ACOGOptic" chance="0.25"/>
+        </attachments>
+        <attachments chance="0.10">
+        <item name="UniversalLight" chance="1.00"/>
+        </attachments>
+	<attachments chance="0.10">
+        <item name="Asmond_Suppressor_NATO_Black" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_FAL_Camo">
+	<attachments chance="1.00">
+        <item name="Asmond_FAL_Buttstock_Camo" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.50">
+        <item name="Asmond_Mag_FAL_20Rnd_Camo" chance="1.00"/>
+        </attachments>
+       	<attachments chance="0.20">
+        <item name="ACOGOptic_6x" chance="0.50"/>
+        <item name="ACOGOptic" chance="0.50"/>
+      	</attachments>
+    </type>
+
+    <type name="Asmond_FAL_DarkWood">
+	<attachments chance="1.00">
+        <item name="Asmond_FAL_Buttstock_DarkWood" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.50">
+        <item name="Mag_FAL_20Rnd" chance="1.00"/>
+        </attachments>
+       	<attachments chance="0.20">
+        <item name="ACOGOptic_6x" chance="0.50"/>
+        <item name="ACOGOptic" chance="0.50"/>
+      	</attachments>
+    </type>
+
+    <type name="Asmond_FAL_Moss">
+	<attachments chance="1.00">
+        <item name="Asmond_FAL_Buttstock_Moss" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.50">
+        <item name="Mag_FAL_20Rnd" chance="1.00"/>
+        </attachments>
+       	<attachments chance="0.20">
+        <item name="ACOGOptic_6x" chance="0.50"/>
+        <item name="ACOGOptic" chance="0.50"/>
+      	</attachments>
+    </type>
+
+    <type name="Asmond_FAL_Wood">
+	<attachments chance="1.00">
+        <item name="Asmond_FAL_Buttstock_Wood" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.50">
+        <item name="Mag_FAL_20Rnd" chance="1.00"/>
+        </attachments>
+       	<attachments chance="0.20">
+        <item name="ACOGOptic_6x" chance="0.50"/>
+        <item name="ACOGOptic" chance="0.50"/>
+      	</attachments>
+    </type>
+
+    <type name="Asmond_FAL_Winter">
+	<attachments chance="1.00">
+        <item name="Asmond_FAL_Buttstock_Winter" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.50">
+        <item name="Mag_FAL_20Rnd" chance="1.00"/>
+        </attachments>
+       	<attachments chance="0.20">
+        <item name="ACOGOptic_6x" chance="0.50"/>
+        <item name="ACOGOptic" chance="0.50"/>
+      	</attachments>
+    </type>
+
+    <type name="Asmond_M4A1_Tan">
+        <attachments chance="1.00">
+        <item name="Asmond_M4_MPBttstck_Tan" chance="1.00"/>
+        </attachments>
+        <attachments chance="1.00">
+        <item name="Asmond_M4_MPHndgrd_Tan" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.30">
+        <item name="Asmond_Optic_Reflex_Tan" chance="0.20"/>
+        <item name="ACOGOptic_6x" chance="0.20"/>
+        <item name="M4_CarryHandleOptic" chance="0.10"/>
+        <item name="BUISOptic" chance="0.10"/>
+        <item name="ReflexOptic" chance="0.10"/>
+        <item name="M4_T3NRDSOptic" chance="0.10"/>
+        <item name="M68Optic" chance="0.10"/>
+        <item name="ACOGOptic" chance="0.10"/>
+        </attachments>
+        <attachments chance="0.90">
+        <item name="Asmond_Mag_M4A1_10Rnd_Tan" chance="0.25"/>
+        <item name="Asmond_Mag_M4A1_20Rnd_Tan" chance="0.25"/>
+        <item name="Asmond_Mag_M4A1_30Rnd_Tan" chance="0.25"/>
+        <item name="Asmond_Mag_M4A1_40Rnd_Tan" chance="0.25"/>
+        </attachments>
+        <attachments chance="0.10">
+        <item name="M9A1_Bayonet" chance="1.00"/>
+        </attachments>
+	<attachments chance="0.10">
+	<item name="Asmond_Suppressor_NATO_Tan" chance="1.00"/>
+	</attachments>
+    </type>
+
+    <type name="Asmond_M4A1_Green">
+        <attachments chance="1.00">
+        <item name="Asmond_M4_OEBttstck_Green" chance="1.00"/>
+        </attachments>
+        <attachments chance="1.00">
+        <item name="Asmond_M4_PlasticHndgrd_Green" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.50">
+        <item name="ReflexOptic" chance="0.25"/>
+        <item name="M4_T3NRDSOptic" chance="0.25"/>
+        <item name="M68Optic" chance="0.25"/>
+        <item name="ACOGOptic" chance="0.25"/>
+        </attachments>
+        <attachments chance="0.90">
+        <item name="Asmond_Mag_M4A1_10Rnd_Green" chance="0.25"/>
+        <item name="Asmond_Mag_M4A1_20Rnd_Green" chance="0.25"/>
+        <item name="Asmond_Mag_M4A1_30Rnd_Green" chance="0.25"/>
+        <item name="Asmond_Mag_M4A1_40Rnd_Green" chance="0.25"/>
+        </attachments>
+        <attachments chance="0.10">
+        <item name="M9A1_Bayonet" chance="1.00"/>
+        </attachments>
+	<attachments chance="0.10">
+	<item name="Asmond_Suppressor_NATO_Green" chance="1.00"/>
+	</attachments>
+    </type>
+
+    <type name="Asmond_M4A1_Dark">
+        <attachments chance="1.00">
+        <item name="Asmond_M4_MPBttstck_Black" chance="1.00"/>
+        </attachments>
+        <attachments chance="1.00">
+        <item name="Asmond_M4_PlasticHndgrd_Black" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.30">
+        <item name="Asmond_Optic_Reflex_Black" chance="0.20"/>
+        <item name="ACOGOptic_6x" chance="0.20"/>
+        <item name="M4_CarryHandleOptic" chance="0.10"/>
+        <item name="BUISOptic" chance="0.10"/>
+        <item name="ReflexOptic" chance="0.10"/>
+        <item name="M4_T3NRDSOptic" chance="0.10"/>
+        <item name="M68Optic" chance="0.10"/>
+        <item name="ACOGOptic" chance="0.10"/>
+        </attachments>
+        <attachments chance="0.50">
+        <item name="Mag_CMAG_10Rnd" chance="0.30"/>
+        <item name="Mag_CMAG_20Rnd" chance="0.25"/>
+        <item name="Mag_STANAG_30Rnd" chance="0.25"/>
+        <item name="Mag_CMAG_30Rnd" chance="0.20"/>
+        </attachments>
+        <attachments chance="0.10">
+        <item name="M9A1_Bayonet" chance="1.00"/>
+        </attachments>
+	<attachments chance="0.10">
+	<item name="Asmond_Suppressor_NATO_Black" chance="1.00"/>
+	</attachments>
+    </type>
+
+    <type name="Asmond_M4A1_Winter">
+        <attachments chance="1.00">
+        <item name="Asmond_M4_CQBBttstck_Grey" chance="1.00"/>
+        </attachments>
+        <attachments chance="1.00">
+        <item name="Asmond_M4_PlasticHndgrd_Grey" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.30">
+        <item name="Asmond_Optic_MK4_Winter" chance="0.50"/>
+        <item name="ReflexOptic" chance="0.50"/>
+        </attachments>
+        <attachments chance="0.50">
+        <item name="Mag_STANAG_30Rnd" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.10">
+        <item name="M9A1_Bayonet" chance="1.00"/>
+        </attachments>
+		<attachments chance="0.10">
+		<item name="Asmond_Suppressor_NATO_Winter" chance="1.00"/>
+		</attachments>
+    </type>
+
+    <type name="Asmond_M4A1_Camo">
+        <attachments chance="1.00">
+        <item name="Asmond_M4_MPBttstck_Black" chance="1.00"/>
+        </attachments>
+        <attachments chance="1.00">
+        <item name="Asmond_M4_MPHndgrd_Black" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.30">
+        <item name="ACOGOptic_6x" chance="0.40"/>
+        <item name="M4_CarryHandleOptic" chance="0.10"/>
+        <item name="BUISOptic" chance="0.10"/>
+        <item name="ReflexOptic" chance="0.10"/>
+        <item name="M4_T3NRDSOptic" chance="0.10"/>
+        <item name="M68Optic" chance="0.10"/>
+        <item name="ACOGOptic" chance="0.10"/>
+        </attachments>
+        <attachments chance="0.50">
+        <item name="Mag_STANAG_30Rnd" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.10">
+        <item name="M9A1_Bayonet" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_M16A2_Purple">
+    <attachments chance="0.40">
+            <item name="Mag_CMAG_10Rnd" chance="0.25"/>
+            <item name="Mag_CMAG_20Rnd" chance="0.25"/>
+            <item name="Mag_CMAG_30Rnd" chance="0.25"/>
+            <item name="Mag_CMAG_40Rnd" chance="0.25"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_M16A2_Green">
+    <attachments chance="0.40">
+            <item name="Mag_CMAG_10Rnd" chance="0.25"/>
+            <item name="Mag_CMAG_20Rnd" chance="0.25"/>
+            <item name="Mag_CMAG_30Rnd" chance="0.25"/>
+            <item name="Mag_CMAG_40Rnd" chance="0.25"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_M16A2_Winter">
+    <attachments chance="0.40">
+            <item name="Mag_CMAG_10Rnd" chance="0.25"/>
+            <item name="Mag_CMAG_20Rnd" chance="0.25"/>
+            <item name="Mag_CMAG_30Rnd" chance="0.25"/>
+            <item name="Mag_CMAG_40Rnd" chance="0.25"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_M16A2_Wooden">
+    <attachments chance="0.40">
+            <item name="Mag_CMAG_10Rnd" chance="0.10"/>
+            <item name="Mag_CMAG_20Rnd" chance="0.10"/>
+            <item name="Mag_CMAG_30Rnd" chance="0.20"/>
+            <item name="Mag_CMAG_40Rnd" chance="0.10"/>
+            <item name="Asmond_Mag_M4A1_10Rnd_Black" chance="0.10"/>
+            <item name="Asmond_Mag_M4A1_20Rnd_Black" chance="0.10"/>
+            <item name="Asmond_Mag_M4A1_30Rnd_Black" chance="0.20"/>
+            <item name="Asmond_Mag_M4A1_40Rnd_Black" chance="0.10"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_M16A2_Camo">
+    <attachments chance="0.40">
+            <item name="Mag_CMAG_10Rnd" chance="0.10"/>
+            <item name="Mag_CMAG_20Rnd" chance="0.10"/>
+            <item name="Mag_CMAG_30Rnd" chance="0.20"/>
+            <item name="Mag_CMAG_40Rnd" chance="0.10"/>
+            <item name="Asmond_Mag_M4A1_10Rnd_Black" chance="0.10"/>
+            <item name="Asmond_Mag_M4A1_20Rnd_Black" chance="0.10"/>
+            <item name="Asmond_Mag_M4A1_30Rnd_Black" chance="0.20"/>
+            <item name="Asmond_Mag_M4A1_40Rnd_Black" chance="0.10"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_M16A2_Tan">
+    <attachments chance="0.40">
+        <item name="Asmond_Mag_M4A1_10Rnd_Tan" chance="0.50"/>
+        <item name="Asmond_Mag_M4A1_20Rnd_Tan" chance="0.50"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_VSS_Black">
+	<attachments chance="1.00">
+	<item name="PSO11Optic" chance="1.00"/>
+	</attachments>
+	<attachments chance="0.35">
+	<item name="Mag_VSS_10Rnd" chance="0.50"/>
+	<item name="Mag_VAL_20Rnd" chance="0.35"/>
+	<item name="Mag_Vikhr_30Rnd" chance="0.15"/>
+	</attachments>
+    </type>
+
+    <type name="Asmond_VSS_Winter">
+	<attachments chance="0.80">
+	<item name="PSO11Optic" chance="0.50"/>
+	<item name="KashtanOptic" chance="0.50"/>
+	</attachments>
+	<attachments chance="0.35">
+	<item name="Mag_VSS_10Rnd" chance="0.50"/>
+	<item name="Mag_VAL_20Rnd" chance="0.35"/>
+	<item name="Mag_Vikhr_30Rnd" chance="0.15"/>
+	</attachments>
+    </type>
+
+    <type name="Asmond_VSS_Stalker">
+	<attachments chance="0.80">
+	<item name="Asmond_Optic_PSO11_Black" chance="1.00"/>
+	</attachments>
+	<attachments chance="0.35">
+	<item name="Mag_VSS_10Rnd" chance="0.50"/>
+	<item name="Mag_VAL_20Rnd" chance="0.35"/>
+	<item name="Mag_Vikhr_30Rnd" chance="0.15"/>
+	</attachments>
+    </type>
+
+    <type name="Asmond_VSS_Yellow">
+	<attachments chance="0.50">
+	<item name="Asmond_Optic_PSO11_Black" chance="0.50"/>
+	<item name="PSO11Optic" chance="0.50"/>
+	</attachments>
+	<attachments chance="0.35">
+	<item name="Mag_VSS_10Rnd" chance="0.50"/>
+	<item name="Mag_VAL_20Rnd" chance="0.35"/>
+	<item name="Mag_Vikhr_30Rnd" chance="0.15"/>
+	</attachments>
+    </type>
+
+    <type name="Asmond_IZH18Rifle_Black"/>
+    <type name="Asmond_SawedoffIzh18_Black"/>
+
+    <type name="Asmond_IZH18Rifle_Brown"/>
+    <type name="Asmond_SawedoffIzh18_Brown"/>
+
+	<type name="Asmond_LeeEnfield_Beige">
+		<damage min="0.45" max="0.65" />
+		<attachments chance="0.4">
+			<item name="Mag_LeeEnfield_10Rnd" chance="1.0" />
+		</attachments>
+	</type>
+
+	<type name="Asmond_LeeEnfield_Black">
+		<damage min="0.45" max="0.65" />
+		<attachments chance="0.4">
+			<item name="Mag_LeeEnfield_10Rnd" chance="1.0" />
+		</attachments>
+	</type>
+
+	<type name="Asmond_LeeEnfield_Yellow">
+		<damage min="0.45" max="0.65" />
+		<attachments chance="0.4">
+			<item name="Mag_LeeEnfield_10Rnd" chance="1.0" />
+		</attachments>
+	</type>
+
+    <type name="Asmond_Repeater_Black"/>
+    <type name="Asmond_Repeater_Wooden"/>
+
+    <type name="Asmond_Ruger1022_Black">
+        <attachments chance="0.60">
+            <item name="Mag_Ruger1022_15Rnd" chance="0.80"/>
+            <item name="Mag_Ruger1022_30Rnd" chance="0.20"/>
+        </attachments>
+        <attachments chance="0.40">
+            <item name="HuntingOptic" chance="0.50"/>
+            <item name="SportingOptic" chance="0.50"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_Ruger1022_Beige">
+        <attachments chance="0.60">
+            <item name="Mag_Ruger1022_15Rnd" chance="0.80"/>
+            <item name="Mag_Ruger1022_30Rnd" chance="0.20"/>
+        </attachments>
+        <attachments chance="0.40">
+            <item name="HuntingOptic" chance="0.50"/>
+            <item name="SportingOptic" chance="0.50"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_SKS_Black">
+        <attachments chance="0.20">
+        <item name="SKS_Bayonet" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.40">
+        <item name="PUScopeOptic" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_SKS_Camo">
+	<attachments chance="0.10">
+	<item name="PUScopeOptic" chance="1.00"/>
+	</attachments>
+    </type>
+
+    <type name="Asmond_SKS_Wood">
+	<attachments chance="0.10">
+	<item name="PUScopeOptic" chance="1.00"/>
+	</attachments>
+    </type>
+
+    <type name="Asmond_SKS_RedWood">
+	<attachments chance="0.10">
+	<item name="PUScopeOptic" chance="1.00"/>
+	</attachments>
+    </type>
+
+    <type name="Asmond_SKS_Green">
+	<attachments chance="0.10">
+	<item name="PUScopeOptic" chance="1.00"/>
+	</attachments>
+    </type>
+
+    <type name="Asmond_SKS_Winter">
+	<attachments chance="0.10">
+	<item name="PUScopeOptic" chance="0.50"/>
+	<item name="Asmond_Optic_PUScope_White" chance="0.50"/>
+	</attachments>
+    </type>
+
+    <type name="Asmond_B95_Wood">
+	<attachments chance="0.30">
+        <item name="HuntingOptic" chance="0.50"/>
+        <item name="SportingOptic" chance="0.50"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_B95_Dark">
+	<attachments chance="0.30">
+        <item name="HuntingOptic" chance="0.50"/>
+        <item name="SportingOptic" chance="0.50"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_B95_Moss">
+	<attachments chance="0.30">
+        <item name="HuntingOptic" chance="0.50"/>
+        <item name="SportingOptic" chance="0.50"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_B95_Winter">
+	<attachments chance="0.30">
+        <item name="HuntingOptic" chance="0.50"/>
+        <item name="SportingOptic" chance="0.50"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_SawoffB95_Wood"/>
+    <type name="Asmond_SawoffB95_Dark"/>
+    <type name="Asmond_SawoffB95_Moss"/>
+    <type name="Asmond_SawoffB95_Winter"/>
+
+    <type name="Asmond_CZ527_Brown">
+	<attachments chance="0.30">
+            <item name="Mag_CZ527_5rnd" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.40">
+	    <item name="SportingOptic" chance="0.50"/>
+	    <item name="HuntingOptic" chance="0.50"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_CZ527_Black">
+	<attachments chance="0.30">
+        <item name="Mag_CZ527_5rnd" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.40">
+	<item name="SportingOptic" chance="0.50"/>
+	<item name="HuntingOptic" chance="0.50"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_CZ527_Camo">
+	<attachments chance="0.30">
+        <item name="Mag_CZ527_5rnd" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.40">
+	<item name="SportingOptic" chance="0.50"/>
+	<item name="HuntingOptic" chance="0.50"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_CZ527_Winter">
+	<attachments chance="0.30">
+        <item name="Mag_CZ527_5rnd" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.40">
+	<item name="SportingOptic" chance="0.50"/>
+	<item name="HuntingOptic" chance="0.50"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_CZ550_Brown">
+	<attachments chance="0.70">
+            <item name="Mag_CZ550_10Rnd" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.40">
+            <item name="HuntingOptic" chance="0.60"/>
+            <item name="SportingOptic" chance="0.40"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_CZ550_Winter">
+	<attachments chance="0.70">
+            <item name="Mag_CZ550_10Rnd" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.40">
+            <item name="HuntingOptic" chance="0.60"/>
+            <item name="SportingOptic" chance="0.40"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_CZ550_Green">
+	<attachments chance="0.70">
+            <item name="Mag_CZ550_10Rnd" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.40">
+            <item name="HuntingOptic" chance="0.60"/>
+            <item name="SportingOptic" chance="0.40"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_CZ550_Black">
+	<attachments chance="0.70">
+            <item name="Mag_CZ550_10Rnd" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.40">
+            <item name="HuntingOptic" chance="0.60"/>
+            <item name="SportingOptic" chance="0.40"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_M14_Tan">
+	<attachments chance="0.80">
+            <item name="MK4Optic_Tan" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.80">
+            <item name="Mag_M14_10Rnd" chance="0.40"/>
+            <item name="Mag_M14_20Rnd" chance="0.60"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_M14_Black">
+    	<attachments chance="0.80">
+	<item name="Mag_M14_10Rnd" chance="0.70"/>
+	<item name="Mag_M14_20Rnd" chance="0.30"/>
+	</attachments>
+	<attachments chance="0.30">
+	<item name="M4_T3NRDSOptic" chance="0.30"/>
+	<item name="ReflexOptic" chance="0.30"/>
+	<item name="ACOGOptic" chance="0.30"/>
+	<item name="ACOGOptic_6x" chance="0.10"/>
+	</attachments>
+    </type>
+
+    <type name="Asmond_M14_Camo">
+    	<attachments chance="0.80">
+	<item name="Mag_M14_10Rnd" chance="0.70"/>
+	<item name="Mag_M14_20Rnd" chance="0.30"/>
+	</attachments>
+	<attachments chance="0.30">
+	<item name="MK4Optic_Green" chance="0.30"/>
+	<item name="ReflexOptic" chance="0.30"/>
+	<item name="ACOGOptic" chance="0.30"/>
+	<item name="ACOGOptic_6x" chance="0.10"/>
+	</attachments>
+    </type>
+
+    <type name="Asmond_M14_Winter">
+    	<attachments chance="0.80">
+	<item name="Mag_M14_10Rnd" chance="0.70"/>
+	<item name="Mag_M14_20Rnd" chance="0.30"/>
+	</attachments>
+	<attachments chance="0.80">
+	<item name="Asmond_Optic_MK4_Winter" chance="1.00"/>
+	</attachments>
+    </type>
+
+    <type name="Asmond_M14_Wooden">
+    	<attachments chance="0.80">
+	<item name="Mag_M14_10Rnd" chance="0.70"/>
+	<item name="Mag_M14_20Rnd" chance="0.30"/>
+	</attachments>
+	<attachments chance="0.30">
+	<item name="MK4Optic_Black" chance="0.20"/>
+	<item name="M4_T3NRDSOptic" chance="0.20"/>
+	<item name="ReflexOptic" chance="0.20"/>
+	<item name="ACOGOptic" chance="0.20"/>
+	<item name="ACOGOptic_6x" chance="0.20"/>
+	</attachments>
+    </type>
+
+    <type name="Asmond_Mosin9130_Dark">
+    <attachments chance="1.00">
+        <item name="Mosin_Compensator" chance="0.50"/>
+        </attachments>
+        <attachments chance="0.50">
+        <item name="PUScopeOptic" chance="0.50"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_Mosin9130_BrownCamo">
+    <attachments chance="1.00">
+        <item name="Mosin_Compensator" chance="0.50"/>
+        </attachments>
+        <attachments chance="0.50">
+        <item name="PUScopeOptic" chance="0.50"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_Mosin9130_RedWood">
+    <attachments chance="1.00">
+        <item name="Mosin_Compensator" chance="0.50"/>
+        </attachments>
+        <attachments chance="0.50">
+        <item name="PUScopeOptic" chance="0.50"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_Mosin9130_Winter">
+    <attachments chance="1.00">
+        <item name="Mosin_Compensator" chance="0.50"/>
+        </attachments>
+        <attachments chance="0.50">
+	    <item name="PUScopeOptic" chance="0.50"/>
+	    <item name="Asmond_Optic_PUScope_White" chance="0.50"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_SawedoffMosin9130_Dark"/>
+    <type name="Asmond_SawedoffMosin9130_BrownCamo"/>
+    <type name="Asmond_SawedoffMosin9130_RedWood"/>
+    <type name="Asmond_SawedoffMosin9130_Winter"/>
+
+    <type name="Asmond_Scout_Camo">
+	<attachments chance="0.50">
+            <item name="Mag_Scout_5Rnd" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.60">
+	    <item name="Asmond_Optic_MK4_Winter" chance="0.20"/>
+            <item name="M68Optic" chance="0.20"/>
+            <item name="ACOGOptic" chance="0.20"/>
+            <item name="ACOGOptic_6x" chance="0.20"/>
+            <item name="MK4Optic_Black" chance="0.20"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_Scout_Grey">
+	<attachments chance="0.50">
+            <item name="Mag_Scout_5Rnd" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.60">
+	    <item name="Asmond_Optic_MK4_Winter" chance="0.20"/>
+            <item name="M68Optic" chance="0.20"/>
+            <item name="ACOGOptic" chance="0.20"/>
+            <item name="ACOGOptic_6x" chance="0.20"/>
+            <item name="MK4Optic_Black" chance="0.20"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_Scout_Beige">
+	<attachments chance="0.50">
+            <item name="Mag_Scout_5Rnd" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.60">
+	    <item name="MK4Optic_Tan" chance="0.20"/>
+            <item name="M68Optic" chance="0.20"/>
+            <item name="ACOGOptic" chance="0.20"/>
+            <item name="ACOGOptic_6x" chance="0.20"/>
+            <item name="MK4Optic_Black" chance="0.20"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_Scout_Green">
+	<attachments chance="0.50">
+            <item name="Mag_Scout_5Rnd" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.60">
+	    <item name="MK4Optic_Green" chance="0.20"/>
+            <item name="M68Optic" chance="0.20"/>
+            <item name="ACOGOptic" chance="0.20"/>
+            <item name="ACOGOptic_6x" chance="0.20"/>
+            <item name="MK4Optic_Black" chance="0.20"/>
+        </attachments>
+    </type>
+
+  <type name="Asmond_Scout_Wooden">
+	<attachments chance="0.50">
+            <item name="Mag_Scout_5Rnd" chance="1.00"/>
+        </attachments>
+        <attachments chance="0.60">
+	    <item name="MK4Optic_Black" chance="0.20"/>
+            <item name="M68Optic" chance="0.20"/>
+            <item name="ACOGOptic" chance="0.20"/>
+            <item name="ACOGOptic_6x" chance="0.20"/>
+            <item name="MK4Optic_Black" chance="0.20"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_SSG82_Black">
+        <attachments chance="0.60">
+            <item name="Mag_SSG82_5rnd" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_SSG82_Winter">
+        <attachments chance="0.80">
+            <item name="Mag_SSG82_5rnd" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_SSG82_RedWood">
+        <attachments chance="0.60">
+            <item name="Mag_SSG82_5rnd" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_SSG82_Green">
+        <attachments chance="0.60">
+            <item name="Mag_SSG82_5rnd" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_SV98_Black">
+        <attachments chance="0.10">
+            <item name="ACOGOptic" chance="0.60"/>
+            <item name="ACOGOptic_6x" chance="0.30"/>
+            <item name="MK4Optic_Black" chance="0.10"/>
+        </attachments>
+        <attachments chance="0.10">
+            <item name="Mag_SV98_10Rnd" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_SV98_Desert">
+        <attachments chance="0.10">
+            <item name="ACOGOptic" chance="0.60"/>
+            <item name="ACOGOptic_6x" chance="0.30"/>
+            <item name="MK4Optic_Tan" chance="0.10"/>
+        </attachments>
+        <attachments chance="0.10">
+            <item name="Mag_SV98_10Rnd" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_SV98_Winter">
+        <attachments chance="0.10">
+            <item name="ACOGOptic" chance="0.60"/>
+            <item name="ACOGOptic_6x" chance="0.30"/>
+            <item name="Asmond_Optic_MK4_Winter" chance="0.10"/>
+        </attachments>
+        <attachments chance="0.10">
+            <item name="Mag_SV98_10Rnd" chance="1.00"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_SV98_Wooden">
+	<attachments chance="0.25">
+	<item name="M4_T3NRDSOptic" chance="0.30"/>	
+	<item name="ReflexOptic" chance="0.30"/>	
+	<item name="ACOGOptic" chance="0.25"/>	
+	<item name="ACOGOptic_6x" chance="0.15"/>
+	</attachments>
+	<attachments chance="0.45">
+	<item name="Mag_SV98_10Rnd" chance="1.00"/>
+	</attachments>
+    </type>
+
+    <type name="Asmond_SVD_Winter">
+	<attachments chance="0.10">
+	<item name="Mag_SVD_10Rnd" chance="1.00"/>
+	</attachments>
+	<attachments chance="0.50">
+	<item name="KashtanOptic" chance="0.50"/>
+	<item name="PSO11Optic" chance="0.30"/>
+	</attachments>
+    </type>
+
+    <type name="Asmond_SVD_RedWood">
+	<attachments chance="0.10">
+	<item name="Mag_SVD_10Rnd" chance="1.00"/>
+	</attachments>
+	<attachments chance="0.50">
+	<item name="KashtanOptic" chance="0.50"/>
+	<item name="PSO11Optic" chance="0.30"/>
+	</attachments>
+    </type>
+
+    <type name="Asmond_SVD_Yellow">
+	<attachments chance="0.10">
+	<item name="Mag_SVD_10Rnd" chance="1.00"/>
+	</attachments>
+	<attachments chance="0.50">
+	<item name="Asmond_Optic_PSO1_Black" chance="0.25"/>
+	<item name="Asmond_Optic_PSO11_Black" chance="0.25"/>
+	<item name="KashtanOptic" chance="0.25"/>
+	<item name="PSO11Optic" chance="0.25"/>
+	</attachments>
+	<attachments chance="0.10">
+	<item name="Asmond_Suppressor_EAST_Black" chance="1.00"/>
+	</attachments>
+    </type>
+
+    <type name="Asmond_SVD_Camo">
+	<attachments chance="0.10">
+	<item name="Mag_SVD_10Rnd" chance="1.00"/>
+	</attachments>
+	<attachments chance="0.50">
+	<item name="Asmond_Optic_PSO1_Black" chance="0.25"/>
+	<item name="Asmond_Optic_PSO11_Black" chance="0.25"/>
+	<item name="KashtanOptic" chance="0.25"/>
+	<item name="PSO11Optic" chance="0.25"/>
+	</attachments>
+	<attachments chance="0.10">
+	<item name="Asmond_Suppressor_EAST_Black" chance="1.00"/>
+	</attachments>
+    </type>
+
+    <type name="Asmond_Winchester70_Black">
+	<attachments chance="0.40">
+        <item name="HuntingOptic" chance="0.50"/>
+        <item name="SportingOptic" chance="0.50"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_Winchester70_Beige">
+	<attachments chance="0.40">
+        <item name="HuntingOptic" chance="0.50"/>
+        <item name="SportingOptic" chance="0.50"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_Winchester70_Green">
+	<attachments chance="0.40">
+        <item name="HuntingOptic" chance="0.50"/>
+        <item name="SportingOptic" chance="0.50"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_Winchester70_RedWood">
+	<attachments chance="0.40">
+        <item name="HuntingOptic" chance="0.50"/>
+        <item name="SportingOptic" chance="0.50"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_Winchester70_Winter">
+	<attachments chance="0.40">
+        <item name="HuntingOptic" chance="0.50"/>
+        <item name="SportingOptic" chance="0.50"/>
+        </attachments>
+    </type>
+
+    <type name="Asmond_M79_Polymer"/>
+    <type name="Asmond_M79_Green"/>
+
+<!-- END ASMOND VANILLA WEAPONS SPAWNABLE TYPES -->
 </spawnabletypes>

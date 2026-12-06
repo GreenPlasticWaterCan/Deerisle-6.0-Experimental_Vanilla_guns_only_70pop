@@ -210,5 +210,17 @@
 
 			<item name="zoneTouchDisableEditPeriodSec" val="300" />
         </territory>
+		<!-- Rentier (AmbientReindeer: spawns near players) -->
+		<territory type="Ambient" name="AmbientReindeer" behavior="DZDeerGroupBeh">
+			<file usable="reindeer_territories" />
+			<agent type="Male" chance="1">
+				<spawn configName="Animal_RangiferTarandus" chance="1" />
+			</agent>
+			<agent type="Female" chance="3">
+				<spawn configName="Animal_RangiferTarandusF" chance="1" />
+			</agent>
+
+			<item name="zoneTouchDisableEditPeriodSec" val="300" />
+		</territory>
 	</territories>
 </env>

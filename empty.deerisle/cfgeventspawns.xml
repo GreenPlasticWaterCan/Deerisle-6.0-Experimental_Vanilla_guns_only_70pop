@@ -2,13 +2,7 @@
 <eventposdef>
   <event name="AmbientFox" />
   <event name="AmbientHare" />
-  <event name="AnimalDeer" />
-  <event name="AnimalCow" />
-  <event name="AnimalSheep" />
-  <event name="AnimalRoeDeer" />
-  <event name="AnimalReindeer" />
   <event name="AnimalWolf" />
-  <event name="AnimalWildBoar" />
   <event name="StaticBoatSubmarine">
 		<pos x="3135.844" z="14343.03" y="0" a="0" />
 		<pos x="353.6406" z="16199.31" y="0" a="0" />
